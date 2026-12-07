@@ -26,7 +26,12 @@
         "transport": "Desde Barranquilla toma transporte hacia Puerto Colombia y pide la parada más próxima al acceso indicado; Salgar, el muelle y Sabanilla tienen entradas distintas. Desde el castillo usa transporte local hasta ese punto.",
         "stay": "Puerto Colombia centro facilita el regreso desde el muelle y ofrece servicios del pueblo. Salgar o Pradomar acercan al litoral y al castillo; comprueba cómo volver de noche antes de elegir alojamiento.",
         "hours": "La ficha municipal registra 06:30–17:30 todos los días; consulta cierres de la plataforma antes de salir.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Mira primero los pilotes desde la orilla y después recorre el tablero habilitado. Antes de salir de la plaza, gira hacia la estación para seguir el antiguo eje ferroviario.",
+        "routeSteps": [
+          "Camina desde la plaza del muelle hacia el acceso señalizado.",
+          "Avanza solo hasta el cierre y regresa mirando tierra adentro hacia la antigua población portuaria."
+        ]
       },
       "en": {
         "title": "Puerto Colombia Pier",
@@ -47,7 +52,12 @@
         "transport": "From Barranquilla travel towards Puerto Colombia and request the stop nearest the specified entrance. Salgar, the pier and Sabanilla have different approaches. From the castle take local transport to that starting point.",
         "stay": "Central Puerto Colombia makes the pier and town services easy to reach. Salgar or Pradomar place you closer to beach stops and the castle; check evening transport before choosing the coastal option.",
         "hours": "The city directory lists 06:30–17:30 daily. Check for deck closures before leaving.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Look at the old piles from shore before walking out on the open deck. Back at the square, turn towards the station to trace the old railway alignment.",
+        "routeSteps": [
+          "Walk from the pier square to the signed entrance.",
+          "Turn back at the barrier and on the return look inland towards the old port town."
+        ]
       },
       "zh": {
         "title": "哥伦比亚港历史码头",
@@ -68,7 +78,12 @@
         "transport": "从巴兰基亚搭往哥伦比亚港方向的交通，按本页具体入口向司机核对下车处。萨尔加尔、码头和萨瓦尼利亚使用不同入口，从城堡宜先搭当地交通至相应起点。",
         "stay": "住哥伦比亚港镇中心方便往返码头和使用镇内服务。住萨尔加尔或普拉多马尔更靠近海岸和城堡，订房前先核对夜间返程交通。",
         "hours": "市旅游目录列每日06:30至17:30，出发前核对桥面是否临时封闭。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先从岸上看旧桥桩，再走开放桥面。回到广场后转向旧车站，顺着当年铁路接入港口的方向走。",
+        "routeSteps": [
+          "从码头广场走向有标识的桥头，只沿获准开放的桥面前行。",
+          "到围栏折返，回程朝内陆看老港镇与码头的关系。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -100,7 +115,12 @@
         "transport": "Desde Barranquilla toma transporte hacia Puerto Colombia y pide la parada más próxima al acceso indicado; Salgar, el muelle y Sabanilla tienen entradas distintas. Desde el castillo usa transporte local hasta ese punto.",
         "stay": "Puerto Colombia centro facilita el regreso desde el muelle y ofrece servicios del pueblo. Salgar o Pradomar acercan al litoral y al castillo; comprueba cómo volver de noche antes de elegir alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Haz la primera pausa en la entrada pública y fíjate en los accesos de los clubes. Si quieres quedarte a comer, elige el local antes de caminar por la arena.",
+        "routeSteps": [
+          "Usa el acceso público de Pradomar y sigue la arena firme paralela a los rompientes.",
+          "Regresa por el mismo acceso antes de que la marea corte el paso."
+        ]
       },
       "en": {
         "title": "Pradomar Beach",
@@ -121,7 +141,12 @@
         "transport": "From Barranquilla travel towards Puerto Colombia and request the stop nearest the specified entrance. Salgar, the pier and Sabanilla have different approaches. From the castle take local transport to that starting point.",
         "stay": "Central Puerto Colombia makes the pier and town services easy to reach. Salgar or Pradomar place you closer to beach stops and the castle; check evening transport before choosing the coastal option.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Pause at the public entrance and note the separate club gates. If you want lunch here, choose a restaurant before setting off along the sand.",
+        "routeSteps": [
+          "Take the public approach to Pradomar, then follow the firm sand parallel to the breakers.",
+          "Return to that same exit before the water narrows the beach."
+        ]
       },
       "zh": {
         "title": "普拉多马尔海滩",
@@ -142,7 +167,12 @@
         "transport": "从巴兰基亚搭往哥伦比亚港方向的交通，按本页具体入口向司机核对下车处。萨尔加尔、码头和萨瓦尼利亚使用不同入口，从城堡宜先搭当地交通至相应起点。",
         "stay": "住哥伦比亚港镇中心方便往返码头和使用镇内服务。住萨尔加尔或普拉多马尔更靠近海岸和城堡，订房前先核对夜间返程交通。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先停在公共入口，记住几个俱乐部各自的门。打算在这里吃午饭的话，先选好餐馆再沿沙滩走。",
+        "routeSteps": [
+          "由普拉多马尔的公共入口下滩，沿破浪线内侧的硬沙步行。",
+          "海水开始收窄通道时，沿原路回到同一出口。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -174,7 +204,12 @@
         "transport": "Desde Barranquilla toma transporte hacia Puerto Colombia y pide la parada más próxima al acceso indicado; Salgar, el muelle y Sabanilla tienen entradas distintas. Desde el castillo usa transporte local hasta ese punto.",
         "stay": "Puerto Colombia centro facilita el regreso desde el muelle y ofrece servicios del pueblo. Salgar o Pradomar acercan al litoral y al castillo; comprueba cómo volver de noche antes de elegir alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Usa una referencia alta en tierra para reconocer el regreso desde la curva de arena. Es una visita corta por acceso propio; deja el recorrido hacia otros sectores para después del traslado.",
+        "routeSteps": [
+          "Entra por el acceso de Solinilla, identifica un punto de regreso en tierra y camina siguiendo la curva de arena.",
+          "Vuelve antes de perder de vista la salida."
+        ]
       },
       "en": {
         "title": "Solinilla Beach",
@@ -195,7 +230,12 @@
         "transport": "From Barranquilla travel towards Puerto Colombia and request the stop nearest the specified entrance. Salgar, the pier and Sabanilla have different approaches. From the castle take local transport to that starting point.",
         "stay": "Central Puerto Colombia makes the pier and town services easy to reach. Salgar or Pradomar place you closer to beach stops and the castle; check evening transport before choosing the coastal option.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Pick a tall landmark inland so you can spot the way back from the bend in the sand. Give Solinilla its own short visit and transfer separately to other beaches.",
+        "routeSteps": [
+          "From the Solinilla access choose a conspicuous return landmark inland, then follow the curve of sand.",
+          "Turn back while that exit is still visible."
+        ]
       },
       "zh": {
         "title": "索利尼利亚海滩",
@@ -216,7 +256,12 @@
         "transport": "从巴兰基亚搭往哥伦比亚港方向的交通，按本页具体入口向司机核对下车处。萨尔加尔、码头和萨瓦尼利亚使用不同入口，从城堡宜先搭当地交通至相应起点。",
         "stay": "住哥伦比亚港镇中心方便往返码头和使用镇内服务。住萨尔加尔或普拉多马尔更靠近海岸和城堡，订房前先核对夜间返程交通。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "从岸上选一个高处地标，走到沙滩弯道也能认出返程方向。索利尼利亚适合单独短逛，其他海滩另行搭车过去。",
+        "routeSteps": [
+          "从索利尼利亚入口先选一个靠陆侧的返程地标，再沿沙滩弧线走。",
+          "趁还看得见出口时原路返回。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -248,7 +293,12 @@
         "transport": "Desde Barranquilla toma transporte hacia Puerto Colombia y pide la parada más próxima al acceso indicado; Salgar, el muelle y Sabanilla tienen entradas distintas. Desde el castillo usa transporte local hasta ese punto.",
         "stay": "Puerto Colombia centro facilita el regreso desde el muelle y ofrece servicios del pueblo. Salgar o Pradomar acercan al litoral y al castillo; comprueba cómo volver de noche antes de elegir alojamiento.",
         "hours": "El directorio turístico indica 08:00–18:00 para el sector organizado. Confirma los servicios disponibles al llegar.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Con niños o personas mayores, identifica primero los baños, la sombra y el punto por el que piensas salir. Después elige dónde sentarte frente al agua.",
+        "routeSteps": [
+          "Desde el área de llegada sigue el itinerario señalizado hasta las carpas; vuelve por el lado de los servicios para localizar baños y salida accesible.",
+          "Desde la arena gira hacia la línea de carpas sin retratar a los usuarios de cerca."
+        ]
       },
       "en": {
         "title": "Sabanilla Beach, Country sector",
@@ -269,7 +319,12 @@
         "transport": "From Barranquilla travel towards Puerto Colombia and request the stop nearest the specified entrance. Salgar, the pier and Sabanilla have different approaches. From the castle take local transport to that starting point.",
         "stay": "Central Puerto Colombia makes the pier and town services easy to reach. Salgar or Pradomar place you closer to beach stops and the castle; check evening transport before choosing the coastal option.",
         "hours": "The tourism directory lists 08:00–18:00 for the serviced sector. Check individual facilities on arrival.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "With children or older visitors, locate the toilets, shade and intended exit before choosing a spot by the water.",
+        "routeSteps": [
+          "From the arrival area follow the marked passage towards the shade tents.",
+          "Return along the service side to locate the toilets and accessible exit."
+        ]
       },
       "zh": {
         "title": "萨瓦尼利亚海滩乡村俱乐部段",
@@ -290,7 +345,12 @@
         "transport": "从巴兰基亚搭往哥伦比亚港方向的交通，按本页具体入口向司机核对下车处。萨尔加尔、码头和萨瓦尼利亚使用不同入口，从城堡宜先搭当地交通至相应起点。",
         "stay": "住哥伦比亚港镇中心方便往返码头和使用镇内服务。住萨尔加尔或普拉多马尔更靠近海岸和城堡，订房前先核对夜间返程交通。",
         "hours": "市旅游目录列该服务区08:00至18:00，具体设施开放情况到场核对。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "带孩子或长者时，先找到厕所、遮阴处和返程出口，再挑看海的位置。",
+        "routeSteps": [
+          "由到达区循标识通往帐篷区，再沿服务设施一侧折返，认清洗手间及无障碍出口。",
+          "站在沙面回望帐篷区，避开游客特写。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -322,7 +382,12 @@
         "transport": "Desde Barranquilla o Puerto Colombia organiza el trayecto por la Vía al Mar hasta el ramal de la playa. Pide al conductor bajar en el acceso público, no en una marina o club privado.",
         "stay": "Santa Verónica permite empezar temprano a caminar por la costa de Juan de Acosta. Puerto Colombia centro facilita combinar el muelle y Salgar; desde allí reserva el traslado por carretera para este balneario.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Pon como referencia de regreso el paso entre los quioscos que hayas usado. Si te quedas a comer, cruza hacia los puestos antes de que se separe el grupo.",
+        "routeSteps": [
+          "Llega al sector de quioscos de Caño Dulce, sal por un paso público hacia el mar y recorre la arena frente a la línea de palmas.",
+          "Regresa por el mismo paso."
+        ]
       },
       "en": {
         "title": "Caño Dulce Beach",
@@ -343,7 +408,12 @@
         "transport": "From Barranquilla or Puerto Colombia arrange transport along Vía al Mar to the beach turnoff. Ask for the public entrance rather than a private club or marina.",
         "stay": "Santa Verónica suits an early start on the Juan de Acosta coast. Central Puerto Colombia works better for combining the pier and Salgar, with a separate road transfer to this beach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Use the gap between the kiosks that you entered through as your return landmark. If staying for lunch, go back to the stalls before the group splits up.",
+        "routeSteps": [
+          "Arrive at the Caño Dulce kiosks.",
+          "Take a public passage to the water and walk in front of the palm line; return through the same opening."
+        ]
       },
       "zh": {
         "title": "卡尼奥杜尔塞海滩",
@@ -364,7 +434,12 @@
         "transport": "从巴兰基亚或哥伦比亚港沿滨海公路到对应海滩岔口，向司机说明要到公共入口，而非私人俱乐部或游艇码头。",
         "stay": "住圣韦罗尼卡适合清早探索胡安德阿科斯塔海岸。住哥伦比亚港镇中心更方便衔接码头和萨尔加尔，但到这处海滩需要另外搭车。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "记住来时穿过哪两个小亭之间的通道。打算吃午饭的话，同行者分开活动前先到小亭区选餐馆。",
+        "routeSteps": [
+          "抵达卡尼奥杜尔塞的小亭区，经公共通道向海，沿棕榈树列前方散步，再由原通道回去。",
+          "在干沙处向小亭取景，展示海滨服务带。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -396,7 +471,12 @@
         "transport": "Desde Barranquilla o Puerto Colombia organiza el trayecto por la Vía al Mar hasta el ramal de la playa. Pide al conductor bajar en el acceso público, no en una marina o club privado.",
         "stay": "Santa Verónica permite empezar temprano a caminar por la costa de Juan de Acosta. Puerto Colombia centro facilita combinar el muelle y Salgar; desde allí reserva el traslado por carretera para este balneario.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Si tienes una salida en bote, acuerda primero con el operador en qué acceso te espera. Deja para después el paseo por la arena desde donde se ven las velas.",
+        "routeSteps": [
+          "Desde la entrada de playa avanza por la arena pública hacia la vista de los veleros.",
+          "Da la vuelta antes de los muelles de servicio y evita los corredores de embarcaciones."
+        ]
       },
       "en": {
         "title": "Puerto Velero Beach",
@@ -417,7 +497,12 @@
         "transport": "From Barranquilla or Puerto Colombia arrange transport along Vía al Mar to the beach turnoff. Ask for the public entrance rather than a private club or marina.",
         "stay": "Santa Verónica suits an early start on the Juan de Acosta coast. Central Puerto Colombia works better for combining the pier and Salgar, with a separate road transfer to this beach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "If you have booked a boat trip, confirm which entrance the operator uses before taking a walk on the sand to see the sails.",
+        "routeSteps": [
+          "Take the beach entrance and walk on public sand towards the view of the sailboats.",
+          "Turn before the service piers, keeping boat lanes clear."
+        ]
       },
       "zh": {
         "title": "贝莱罗港海滩",
@@ -438,7 +523,12 @@
         "transport": "从巴兰基亚或哥伦比亚港沿滨海公路到对应海滩岔口，向司机说明要到公共入口，而非私人俱乐部或游艇码头。",
         "stay": "住圣韦罗尼卡适合清早探索胡安德阿科斯塔海岸。住哥伦比亚港镇中心更方便衔接码头和萨尔加尔，但到这处海滩需要另外搭车。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "订了船就先和运营方约清在哪个入口接人，把沿沙滩看帆船的短走留在接头之后。",
+        "routeSteps": [
+          "由海滩入口沿公共沙地向可看见帆船的位置步行，服务码头前折返，避开船艇通道。",
+          "以码头为侧景展示船艇区与沙滩边界。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -470,7 +560,12 @@
         "transport": "Desde Barranquilla o Puerto Colombia organiza el trayecto por la Vía al Mar hasta el ramal de la playa. Pide al conductor bajar en el acceso público, no en una marina o club privado.",
         "stay": "Santa Verónica permite empezar temprano a caminar por la costa de Juan de Acosta. Puerto Colombia centro facilita combinar el muelle y Salgar; desde allí reserva el traslado por carretera para este balneario.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Entra por el pueblo y ubica un punto de recogida del mismo lado. Si sigues a Salinas del Rey, termina esa primera vuelta antes de trasladarte al otro acceso.",
+        "routeSteps": [
+          "Parte del acceso del poblado de Santa Verónica, camina frente a los restaurantes sin cruzar las mesas y vuelve al acceso por la franja seca.",
+          "Desde el borde seco vuelve la cámara hacia la fachada marítima del pueblo."
+        ]
       },
       "en": {
         "title": "Santa Verónica Beach",
@@ -491,7 +586,12 @@
         "transport": "From Barranquilla or Puerto Colombia arrange transport along Vía al Mar to the beach turnoff. Ask for the public entrance rather than a private club or marina.",
         "stay": "Santa Verónica suits an early start on the Juan de Acosta coast. Central Puerto Colombia works better for combining the pier and Salgar, with a separate road transfer to this beach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Approach through the village and pick a pickup point there. If continuing to Salinas del Rey, finish this walk before transferring to the other entrance.",
+        "routeSteps": [
+          "Start at the village beach approach.",
+          "Walk seaward of the restaurants without crossing their dining areas, then return along dry sand."
+        ]
       },
       "zh": {
         "title": "圣韦罗尼卡海滩",
@@ -512,7 +612,12 @@
         "transport": "从巴兰基亚或哥伦比亚港沿滨海公路到对应海滩岔口，向司机说明要到公共入口，而非私人俱乐部或游艇码头。",
         "stay": "住圣韦罗尼卡适合清早探索胡安德阿科斯塔海岸。住哥伦比亚港镇中心更方便衔接码头和萨尔加尔，但到这处海滩需要另外搭车。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "从村里进入，在同一侧约好接车点。若接着去萨利纳斯德尔雷，先走完这段，再换车到另一处入口。",
+        "routeSteps": [
+          "由圣韦罗尼卡村内通道下滩，在餐厅朝海的一侧步行，绕开餐桌后沿干沙返回。",
+          "从干沙处回望村镇临海一侧。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -544,7 +649,12 @@
         "transport": "Desde Barranquilla o Puerto Colombia organiza el trayecto por la Vía al Mar hasta el ramal de la playa. Pide al conductor bajar en el acceso público, no en una marina o club privado.",
         "stay": "Santa Verónica permite empezar temprano a caminar por la costa de Juan de Acosta. Puerto Colombia centro facilita combinar el muelle y Salgar; desde allí reserva el traslado por carretera para este balneario.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Observa el kitesurf de lado, desde fuera de la zona de lanzamiento. Antes de reservar una clase, pregunta a la escuela por equipo, punto de encuentro y condiciones del día.",
+        "routeSteps": [
+          "Ubica el acceso público y pregunta dónde empieza la zona de despegue.",
+          "Camina por fuera de esa zona hasta un punto lateral y vuelve sin pasar bajo las cometas."
+        ]
       },
       "en": {
         "title": "Salinas del Rey kite beach",
@@ -565,7 +675,12 @@
         "transport": "From Barranquilla or Puerto Colombia arrange transport along Vía al Mar to the beach turnoff. Ask for the public entrance rather than a private club or marina.",
         "stay": "Santa Verónica suits an early start on the Juan de Acosta coast. Central Puerto Colombia works better for combining the pier and Salgar, with a separate road transfer to this beach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Watch kiteboarding from the side, outside the launch area. Before booking a lesson, ask the school about equipment, its meeting point and conditions.",
+        "routeSteps": [
+          "Locate the public entrance and ask where the launch zone begins.",
+          "Walk around it to a side-on viewing spot and retrace your steps without passing beneath kites."
+        ]
       },
       "zh": {
         "title": "萨利纳斯德尔雷风筝冲浪海滩",
@@ -586,7 +701,12 @@
         "transport": "从巴兰基亚或哥伦比亚港沿滨海公路到对应海滩岔口，向司机说明要到公共入口，而非私人俱乐部或游艇码头。",
         "stay": "住圣韦罗尼卡适合清早探索胡安德阿科斯塔海岸。住哥伦比亚港镇中心更方便衔接码头和萨尔加尔，但到这处海滩需要另外搭车。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "从起飞区外侧看风筝冲浪。想报名课程，先问学校当天海况、装备和集合地点。",
+        "routeSteps": [
+          "在公共入口询问起飞区边界，沿外围步行到侧向观赛位置，返程不要从风筝下方穿过。",
+          "后退至沙滩陆侧，同时表现岸线和运动区。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -617,8 +737,13 @@
         "region": "Ribera y norte de Barranquilla",
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
-        "hours": "El directorio municipal indica martes a domingo 06:00–18:00. Comprueba la última admisión y los sectores habilitados con el ecoparque.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "hours": "Martes a domingo, 06:00–18:00; último ingreso a las 17:00. Los sábados, el sendero Manglar abre a las 14:00.",
+        "fees": "La entrada a los senderos es gratuita. Las actividades náuticas se contratan por separado.",
+        "visitTip": "Elige el sendero según el acceso habilitado. En el tramo bajo sombra, mira las raíces del manglar; en el abierto, levanta la vista hacia las aves sobre la laguna.",
+        "routeSteps": [
+          "Entra por el control del ecoparque y confirma qué tramo de pasarela está habilitado.",
+          "Sigue ese recorrido hasta el primer claro sobre el agua y regresa sobre la plataforma."
+        ]
       },
       "en": {
         "title": "Mallorquín Lagoon Ecopark",
@@ -638,8 +763,13 @@
         "region": "North Barranquilla and its waterside",
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
-        "hours": "The city directory lists Tuesday–Sunday 06:00–18:00. Check last admission and accessible boardwalks with the park.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "hours": "Tuesday to Sunday, 06:00–18:00, with last admission at 17:00. On Saturdays, the Manglar trail opens at 14:00.",
+        "fees": "The walking trails are free. Book water activities separately.",
+        "visitTip": "Choose the trail according to the open entrance. Look at mangrove roots along the shaded stretch and watch for birds over the lagoon from the open sections.",
+        "routeSteps": [
+          "At the ecopark checkpoint ask which boardwalk is open.",
+          "Stay on it to the first unobstructed view of the lagoon; return on the raised platform."
+        ]
       },
       "zh": {
         "title": "马略尔金潟湖生态公园",
@@ -659,11 +789,17 @@
         "region": "巴兰基亚北部与滨水区",
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
-        "hours": "市旅游目录列周二至周日06:00至18:00，末次入园及开放栈道请核对公园当日公告。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "hours": "周二至周日 06:00–18:00，17:00 停止入园。周六红树林步道 14:00 开放。",
+        "fees": "步道免费，水上活动单独办理。",
+        "visitTip": "先按开放入口选步道。在树荫段观察红树林根系，在开阔段抬头找潟湖上的鸟。",
+        "routeSteps": [
+          "从生态公园出入口询问当天开放的栈道，沿开放段走到第一处视野开阔的水面，再沿架高步道返回。",
+          "在栈道阴影段取根系细节，勿下泥地。"
+        ]
       }
     },
-    "minutes": "60–90"
+    "minutes": "60–90",
+    "accessSource": "https://visit.barranquilla.gov.co/planes/cienaga-de-mallorquin"
   },
   {
     "slug": "playa-puerto-mocho",
@@ -692,7 +828,12 @@
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Consulta el regreso en la estación de Las Flores antes de salir hacia la playa. Cuando llegues, ubica el punto de embarque de vuelta antes de alejarte del sector señalizado.",
+        "routeSteps": [
+          "Localiza la estación de Las Flores y confirma el transporte autorizado hasta Puerto Mocho.",
+          "Desde la llegada camina por la zona de playa señalizada y vuelve al mismo desembarque."
+        ]
       },
       "en": {
         "title": "Puerto Mocho Beach",
@@ -713,7 +854,12 @@
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Check the return service at Las Flores station before heading for the beach. Once there, find the boarding point before walking away from the signed area.",
+        "routeSteps": [
+          "Find the Las Flores station and check the authorised transport to Puerto Mocho.",
+          "At the beach walk the marked visitor area and return to the same arrival point."
+        ]
       },
       "zh": {
         "title": "莫乔港海滩",
@@ -734,7 +880,12 @@
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "在拉斯弗洛雷斯站先查返程班次。抵达海滩后认清回程上车点，再沿标识范围步行。",
+        "routeSteps": [
+          "到拉斯弗洛雷斯车站核对开往海滩的交通。",
+          "抵达后沿开放沙滩步行，返程回到原下车点。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -766,7 +917,12 @@
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Compón desde el perímetro peatonal con margen para que se vea el hueco central. Cruza solo por el paso marcado, aunque desde la calzada parezca más fácil centrar la escultura.",
+        "routeSteps": [
+          "Llega al sector de la rotonda de calle 110, identifica el paso peatonal y toma la vista desde el perímetro.",
+          "No atravieses los carriles para centrar la foto."
+        ]
       },
       "en": {
         "title": "Window to the World",
@@ -787,7 +943,12 @@
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Frame from the pedestrian perimeter and leave room around the central opening. Use the marked crossing even if the roadway seems to offer a straighter angle.",
+        "routeSteps": [
+          "Arrive at the Calle 110 roundabout, locate a pedestrian crossing and view the piece from the perimeter.",
+          "Stay out of traffic when lining up a photograph."
+        ]
       },
       "zh": {
         "title": "世界之窗纪念碑",
@@ -808,7 +969,12 @@
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "在人行区取景，给雕塑中央的空隙留出空间。即使车道角度更正，也只从标线过街。",
+        "routeSteps": [
+          "抵达110街环岛后先找到人行过街处，从环岛外围找角度，取景时不要穿过车流。",
+          "沿人行道横移，拍出玻璃色块的厚度。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -839,8 +1005,13 @@
         "region": "Ribera y norte de Barranquilla",
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
-        "hours": "Comprueba la sesión de hoy con el responsable antes de salir. Las horas de taquilla, culto o actividad pueden diferir del acceso a la calle.",
-        "fees": "Compra únicamente el billete de la atracción elegida mediante la taquilla o el canal enlazado en Visit Barranquilla. Caminar por el malecón es independiente de subir."
+        "hours": "La noria abre de martes a domingo y festivos, 10:00–22:00.",
+        "fees": "El operador publica una tarifa de COP 15.000 por persona. Compra en la taquilla detrás del Pabellón de Cristal o a través de TuBoleta. El paseo por el malecón es libre.",
+        "visitTip": "Decide en el paseo si prefieres luz para ver el río o luces de ciudad al anochecer. Ubica la taquilla detrás del Pabellón de Cristal antes de elegir un turno.",
+        "routeSteps": [
+          "Desde el Pabellón de Cristal sigue las indicaciones de taquilla.",
+          "Puedes ver la estructura desde el paseo antes de decidir si compras un viaje."
+        ]
       },
       "en": {
         "title": "Luna del Río observation wheel",
@@ -860,8 +1031,13 @@
         "region": "North Barranquilla and its waterside",
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
-        "hours": "Check today’s visitor session with the venue before leaving. Ticket desk, worship or programme hours can differ from street access.",
-        "fees": "Buy the specific ride through its ticket office or the channel linked by Visit Barranquilla. Walking on the promenade does not include the ride."
+        "hours": "The wheel operates Tuesday to Sunday and on public holidays, 10:00–22:00.",
+        "fees": "The operator lists COP 15,000 per rider. Buy tickets behind the Crystal Pavilion or through TuBoleta. The promenade is free to walk.",
+        "visitTip": "Decide from the promenade whether you prefer daylight on the river or city lights at dusk. Find the desk behind the Crystal Pavilion before choosing a time.",
+        "routeSteps": [
+          "Walk from the Crystal Pavilion towards the marked ticket office.",
+          "Examine the wheel from the promenade before deciding whether to buy a ride."
+        ]
       },
       "zh": {
         "title": "河月摩天轮",
@@ -881,11 +1057,17 @@
         "region": "巴兰基亚北部与滨水区",
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
-        "hours": "出发前向接待方核对当天可参观时段，售票、礼拜或活动时间与街道通行不同。",
-        "fees": "到该项目售票处或市旅游目录列出的渠道购买对应设施的票，滨河步道通行与游乐设施乘坐分开。"
+        "hours": "摩天轮周二至周日及公共假日 10:00–22:00 开放。",
+        "fees": "运营方公布票价为每人 15,000 哥伦比亚比索，可在水晶展馆后方售票处或通过 TuBoleta 购票。滨河步道免费。",
+        "visitTip": "想看河道选白天，想看城市灯光选傍晚。先到水晶展馆后面的售票处，再选乘坐时段。",
+        "routeSteps": [
+          "从水晶展亭循售票指示步行，在步道上先看清轮体结构，再决定是否购票乘坐。",
+          "从展亭侧面以河岸为背景拍轿厢。"
+        ]
       }
     },
-    "minutes": "30–50"
+    "minutes": "30–50",
+    "accessSource": "https://granmalecon.com/lunadelrio/"
   },
   {
     "slug": "carrusel-del-rio",
@@ -913,8 +1095,13 @@
         "region": "Ribera y norte de Barranquilla",
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
-        "hours": "Comprueba la sesión de hoy con el responsable antes de salir. Las horas de taquilla, culto o actividad pueden diferir del acceso a la calle.",
-        "fees": "Compra únicamente el billete de la atracción elegida mediante la taquilla o el canal enlazado en Visit Barranquilla. Caminar por el malecón es independiente de subir."
+        "hours": "Martes a jueves 16:00–22:00; viernes a domingo y festivos 10:00–22:00. Cuando abre el lunes festivo, cierra el martes siguiente.",
+        "fees": "El carrusel tiene entrada propia en TuBoleta. El paseo por el malecón no necesita boleto.",
+        "visitTip": "Con niños, acuerda el punto de encuentro junto a la salida del carrusel antes de entrar a la fila. La noria cercana sirve como referencia para volver al paseo.",
+        "routeSteps": [
+          "Entra al sector recreodeportivo por calle 72 y avanza hacia la noria.",
+          "Busca la fila propia del carrusel y confirma en el acceso las condiciones para niños."
+        ]
       },
       "en": {
         "title": "River Carousel",
@@ -934,8 +1121,13 @@
         "region": "North Barranquilla and its waterside",
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
-        "hours": "Check today’s visitor session with the venue before leaving. Ticket desk, worship or programme hours can differ from street access.",
-        "fees": "Buy the specific ride through its ticket office or the channel linked by Visit Barranquilla. Walking on the promenade does not include the ride."
+        "hours": "Tuesday to Thursday 16:00–22:00. Friday to Sunday and public holidays 10:00–22:00. The carousel closes on the Tuesday after it opens on a Monday public holiday.",
+        "fees": "Buy the carousel’s own ticket through TuBoleta. The promenade is free to walk.",
+        "visitTip": "With children, agree on a meeting point by the carousel exit before joining the queue. Use the nearby wheel to find your way back to the promenade.",
+        "routeSteps": [
+          "Enter the recreation sector from Calle 72 and head for the observation wheel.",
+          "Find the carousel's own queue and check children's admission conditions at its entrance."
+        ]
       },
       "zh": {
         "title": "河畔旋转木马",
@@ -955,11 +1147,17 @@
         "region": "巴兰基亚北部与滨水区",
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
-        "hours": "出发前向接待方核对当天可参观时段，售票、礼拜或活动时间与街道通行不同。",
-        "fees": "到该项目售票处或市旅游目录列出的渠道购买对应设施的票，滨河步道通行与游乐设施乘坐分开。"
+        "hours": "周二至周四 16:00–22:00，周五至周日及公共假日 10:00–22:00。若周一公共假日开放，次日周二补休。",
+        "fees": "旋转木马在 TuBoleta 单独售票，滨河步道免费。",
+        "visitTip": "带孩子排队前先约好旋转木马出口旁的会合处。出来后可用近处的摩天轮辨认返回滨河步道的方向。",
+        "routeSteps": [
+          "从72街进入滨河游乐区，向摩天轮方向走，认清旋转木马自己的排队入口，到入口核对儿童乘坐条件。",
+          "沿步道侧移，同框展示附近的摩天轮。"
+        ]
       }
     },
-    "minutes": "30–50"
+    "minutes": "30–50",
+    "accessSource": "https://barranquilla.gov.co/mi-barranquilla/de-barranquilla-para-el-mundo-ya-comenzo-a-girar-el-carrusel-del-rio-alcalde-char"
   },
   {
     "slug": "muelle-gran-malecon",
@@ -988,7 +1186,12 @@
         "transport": "Desde Puerto Colombia llega primero al norte de Barranquilla. Usa transporte urbano o taxi hasta la entrada concreta de la ficha; el corredor fluvial es largo y los accesos no son intercambiables.",
         "stay": "Riomar o Alto Prado acortan los traslados a los accesos del norte. El Prado conviene para combinar la ribera con un día de arquitectura; calcula el regreso al hotel después de un programa nocturno.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Si vas a embarcar, separa el tiempo de taquilla del paseo. Si solo te interesa el río, quédate en la plataforma pública y deja libre la zona de embarque.",
+        "routeSteps": [
+          "Desde Puerta de Oro sigue los letreros hacia el Gran Malecón y busca la entrada del muelle.",
+          "Quédate en la zona de paseo; el embarque depende del servicio anunciado."
+        ]
       },
       "en": {
         "title": "Puerta de Oro river pier",
@@ -1009,7 +1212,12 @@
         "transport": "From Puerto Colombia reach northern Barranquilla first. Take city transport or a taxi to the specific entry in this guide. The long river corridor has several entrances which are not interchangeable.",
         "stay": "Riomar or Alto Prado shorten transfers to the northern entrances. El Prado suits a river visit paired with an architectural day; plan the return to your hotel after evening activities.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "If boarding, allow separate time for ticketing and the waterfront walk. If you are here for the river view, stay on the public deck and leave the boarding area clear.",
+        "routeSteps": [
+          "Follow signs from Puerta de Oro to the Gran Malecón, then find the pier entrance.",
+          "Remain on the public deck; boarding depends on the service offered."
+        ]
       },
       "zh": {
         "title": "黄金之门河岸码头",
@@ -1030,7 +1238,12 @@
         "transport": "从哥伦比亚港先到巴兰基亚北部，再换市内交通或出租车至本页所列具体入口。滨水走廊很长，不同入口不可混用。",
         "stay": "住里奥马尔或上普拉多可缩短前往北部入口的车程。住普拉多更方便把滨水与建筑散步结合，若参加夜间活动应事先安排返程。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "准备登船时，把购票与散步分开留时间。只看河景可待在公共平台，把登船通道留给乘客。",
+        "routeSteps": [
+          "从黄金之门会展区循标识向大滨河道步行，找到码头入口。",
+          "留在公共桥面，乘船须按当日运营安排。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -1062,7 +1275,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "La ficha de la ciudad registra lunes a viernes 08:00–15:00. Los actos culturales pueden modificar el acceso interior.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Antes de buscar una exposición, mira cómo el edificio se orienta hacia el caño desde la plazoleta. Pasea luego hacia la Aduana como parada patrimonial separada.",
+        "routeSteps": [
+          "Llega por la carrera 46, rodea solamente el frente peatonal y mira desde la plaza hacia el canal.",
+          "Pregunta por exposiciones antes de intentar ingresar."
+        ]
       },
       "en": {
         "title": "Old River Authority Building",
@@ -1083,7 +1301,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "The city directory lists weekdays 08:00–15:00. Events may change interior access.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "Before looking for an exhibition, see how the building faces the channel from the small square. Continue to La Aduana as a separate heritage stop.",
+        "routeSteps": [
+          "Approach on Carrera 46, follow the pedestrian frontage and look from the square towards the channel.",
+          "Ask about exhibitions before entering."
+        ]
       },
       "zh": {
         "title": "旧河务署",
@@ -1104,7 +1327,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "市旅游目录列工作日08:00至15:00，文化活动可能改变室内开放。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "先从小广场观察建筑怎样面向河道，再去问展览。海关旧址是下一处独立的历史建筑，可以随后步行过去。",
+        "routeSteps": [
+          "沿46大道抵达，顺行人一侧绕过建筑正面，从广场朝水道方向观察。",
+          "想进馆先问是否有开放展览。"
+        ]
       }
     },
     "minutes": "30–50"
@@ -1136,7 +1364,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Retrocede hasta que entren en el encuadre el tramo largo y sus vanos repetidos. La visita exterior funciona antes o después de la Aduana sin depender del horario de sus salas.",
+        "routeSteps": [
+          "Busca el frente de calle 39 en el sector de la Aduana.",
+          "Observa primero la longitud del edificio desde la acera opuesta y continúa a pie hacia la plaza aduanera."
+        ]
       },
       "en": {
         "title": "Montoya Railway Station",
@@ -1157,7 +1390,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Step back to frame the long frontage and its repeated openings. An exterior stop fits before or after La Aduana without relying on its gallery hours.",
+        "routeSteps": [
+          "Find the Calle 39 frontage in the customs district.",
+          "Take in the length of the station from the opposite pavement, then continue towards the customs plaza."
+        ]
       },
       "zh": {
         "title": "蒙托亚火车站",
@@ -1178,7 +1416,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "往后退，让长立面和重复的门窗开口都入镜。只看外观适合排在海关旧址前后，不受其展室时段限制。",
+        "routeSteps": [
+          "到海关区39街一侧找站房，先从街对面观察建筑的长度，再步行前往海关广场。",
+          "在街角斜拍旧铁路建筑。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -1210,7 +1453,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "La ficha municipal indica lunes a sábado 08:30–18:30, domingo cerrado. Las dependencias culturales tienen horarios propios.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Mira primero el edificio desde el centro de la plaza. Si vas a biblioteca o al CIMU, pregunta por ese acceso concreto antes de seguir el primer letrero que veas.",
+        "routeSteps": [
+          "Entra por el acceso del complejo en Vía 40.",
+          "Recorre el frente de la Aduana y vuelve al punto de información para identificar biblioteca y archivo sin invadir oficinas."
+        ]
       },
       "en": {
         "title": "Customs Plaza",
@@ -1231,7 +1479,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "The city lists Monday–Saturday 08:30–18:30 and Sunday closure. Cultural facilities keep separate hours.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "See the building from the centre of the square first. If visiting the library or CIMU, ask for its specific entrance before following the nearest sign.",
+        "routeSteps": [
+          "Enter the complex from Vía 40, walk along the former customs facade, then return to reception for directions to the library and archive.",
+          "From an edge of the square use the open space as foreground."
+        ]
       },
       "zh": {
         "title": "海关广场",
@@ -1252,7 +1505,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "市旅游目录列周一至周六08:30至18:30，周日关闭，各文化设施另有开放时间。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先到广场中央看建筑。要进图书馆或城市记忆中心，请先问清对应入口，再按标识走。",
+        "routeSteps": [
+          "从40号大道一侧进入，沿旧海关立面走一段，再回接待处问清图书馆与档案馆入口，避免误入办公区。",
+          "从广场侧缘把空旷地面作为前景。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -1284,7 +1542,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Horario del directorio: lunes a viernes 08:00–17:00 y sábado 09:00–11:45. Consulta cambios festivos en la biblioteca.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Si buscas material sobre el puerto, llega con un tema o nombre para preguntar. Deja la visita fotográfica a la Aduana para la salida y respeta el silencio en la sala.",
+        "routeSteps": [
+          "Desde la portería de Vía 40 pide la Biblioteca Piloto y sigue las señales de lectura, no las del archivo.",
+          "Consulta en mostrador qué salas admiten visitantes ese día."
+        ]
       },
       "en": {
         "title": "Caribbean Pilot Library",
@@ -1305,7 +1568,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Directory hours are Monday–Friday 08:00–17:00 and Saturday 09:00–11:45. Check holiday changes with the library.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "If you want material on the port, bring a subject or name to ask for. Save exterior photography at La Aduana for afterwards and keep the reading room quiet.",
+        "routeSteps": [
+          "At the Vía 40 gate ask for Biblioteca Piloto and follow the reading-room signs rather than the archive signs.",
+          "Check which rooms welcome visitors at the desk."
+        ]
       },
       "zh": {
         "title": "加勒比示范图书馆",
@@ -1326,7 +1594,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "旅游目录列周一至周五08:00至17:00、周六09:00至11:45，节假日向馆方核对。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "想在馆里查港口资料，可以带着主题或人名去问。海关旧址外观留到出来再拍，馆内保持安静。",
+        "routeSteps": [
+          "在40号大道门岗询问示范图书馆，循阅览区而非档案馆的指示前行，到柜台确认当日对访客开放的空间。",
+          "馆方允许时拍书架，避开能辨认的读者。"
+        ]
       }
     },
     "minutes": "30–50"
@@ -1358,7 +1631,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "El directorio registra lunes a viernes 08:00–16:30; fines de semana 09:00–11:30 y 12:00–15:30. Los eventos pueden modificar turnos.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Elige dentro una imagen de la ciudad antigua y, al volver a la plaza, busca fuera un rasgo urbano que puedas comparar. La biblioteca tiene un acceso y una visita propios.",
+        "routeSteps": [
+          "Desde la plaza de la Aduana busca en recepción el acceso de CIMU.",
+          "Confirma si hay recorrido o exposición disponible y termina regresando a la plaza para comparar paisaje y relato."
+        ]
       },
       "en": {
         "title": "Interactive Centre for Urban Memory",
@@ -1379,7 +1657,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Listed hours are weekdays 08:00–16:30, weekends 09:00–11:30 and noon–15:30. Special events can change sessions.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "Choose an image of the older city indoors, then look for a detail to compare when you return to the square. Allow separate time for the library if you plan to visit it.",
+        "routeSteps": [
+          "From the customs plaza ask at reception for the CIMU entrance and its current programme.",
+          "After the visit step back onto the plaza and compare the urban landscape with what you saw inside."
+        ]
       },
       "zh": {
         "title": "城市记忆互动中心",
@@ -1400,7 +1683,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "目录列工作日08:00至16:30，周末09:00至11:30及12:00至15:30，遇活动调整。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "在馆里挑一张旧城图片，回到广场后找一个同类城市细节相对照。若还要去图书馆，给它单独留一段时间。",
+        "routeSteps": [
+          "从海关广场到服务台找到互动中心入口，核对当前开放的展览或导览。",
+          "看完回到广场，对照眼前街景和馆内所见。"
+        ]
       }
     },
     "minutes": "30–50"
@@ -1432,7 +1720,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "El directorio de la ciudad indica diariamente 07:00–19:30. Consulta al templo los intervalos libres de celebraciones.",
-        "fees": "La asistencia al culto difiere de una visita organizada. Pregunta en el templo por recorridos disponibles y sus condiciones."
+        "fees": "La asistencia al culto difiere de una visita organizada. Pregunta en el templo por recorridos disponibles y sus condiciones.",
+        "visitTip": "Empieza en el extremo de la plaza para ver ambas torres sin inclinar la cámara. Deja libre el eje de llegada de quienes van al culto al acercarte al templo.",
+        "routeSteps": [
+          "Empieza en la plaza frente a la carrera 42.",
+          "Mira el conjunto desde el extremo opuesto y acércate por el eje central sin obstaculizar a los fieles."
+        ]
       },
       "en": {
         "title": "Church of San Nicolás de Tolentino",
@@ -1453,7 +1746,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "The city directory lists 07:00–19:30 daily. Ask the church for times outside services.",
-        "fees": "Attending worship is separate from an organised visit. Ask church staff about available tours and conditions."
+        "fees": "Attending worship is separate from an organised visit. Ask church staff about available tours and conditions.",
+        "visitTip": "Start at the far side of the square to frame both towers without tilting the camera. Keep the path to the church clear as you approach.",
+        "routeSteps": [
+          "Start in the square opposite Carrera 42.",
+          "View the complete frontage from the far side, then approach along the central axis, leaving entrances free for worshippers."
+        ]
       },
       "zh": {
         "title": "圣尼古拉斯·德托伦蒂诺教堂",
@@ -1474,7 +1772,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "市旅游目录列每日07:00至19:30，适合参观的礼拜间隔请问教堂。",
-        "fees": "参加礼拜与预约导览不同，具体参观项目及收费向教堂工作人员核对。"
+        "fees": "参加礼拜与预约导览不同，具体参观项目及收费向教堂工作人员核对。",
+        "visitTip": "先在广场远端拍双塔，不必大幅仰起相机。向教堂走近时给前来礼拜的人留出直行通道。",
+        "routeSteps": [
+          "从42大道前的广场出发，先在远侧看完整立面，再沿中轴靠近，为进出礼拜的人留出门口。",
+          "在广场侧面取尖拱细节，留出门口。"
+        ]
       }
     },
     "minutes": "30–50"
@@ -1506,7 +1809,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Haz primero la vista amplia desde el lado peatonal de la plaza. Si hay montaje para un acto, conserva la visita exterior y sigue el recorrido alternativo señalizado.",
+        "routeSteps": [
+          "Llega al cruce de calle 53 y carrera 46.",
+          "Entra por el paso señalizado y recorre la explanada mirando hacia la Catedral; durante montajes sigue los desvíos oficiales."
+        ]
       },
       "en": {
         "title": "Peace Square",
@@ -1527,7 +1835,13 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Start with the broad view from the pedestrian side of the square. If an event is being set up, stick to the outdoor visit and follow marked diversions.",
+        "routeSteps": [
+          "Start at Calle 53 and Carrera 46.",
+          "Use a marked crossing, then walk across the open space facing the cathedral.",
+          "Follow event diversions during setup."
+        ]
       },
       "zh": {
         "title": "和平广场",
@@ -1548,7 +1862,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先从广场步行侧看全景。若在布置活动，就按标示绕行，保留广场外观这一站。",
+        "routeSteps": [
+          "到53街与46大道交会处，从标识过街点进入广场，朝主教座堂方向穿过开阔场地，遇活动布置按指示绕行。",
+          "在临街边缘纵向拍广场。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -1580,7 +1899,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Comprueba la sesión de hoy con el responsable antes de salir. Las horas de taquilla, culto o actividad pueden diferir del acceso a la calle.",
-        "fees": "La asistencia al culto difiere de una visita organizada. Pregunta en el templo por recorridos disponibles y sus condiciones."
+        "fees": "La asistencia al culto difiere de una visita organizada. Pregunta en el templo por recorridos disponibles y sus condiciones.",
+        "visitTip": "Mira la silueta completa desde la Plaza de la Paz antes de entrar. Si hay una celebración, espera en el exterior y guarda la cámara durante el culto.",
+        "routeSteps": [
+          "Desde la Plaza de la Paz busca el acceso indicado para visitantes.",
+          "Entra solo si está permitido, observa primero el eje del altar y sal por la puerta pública señalizada."
+        ]
       },
       "en": {
         "title": "Metropolitan Cathedral of Mary Queen",
@@ -1601,7 +1925,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Check today’s visitor session with the venue before leaving. Ticket desk, worship or programme hours can differ from street access.",
-        "fees": "Attending worship is separate from an organised visit. Ask church staff about available tours and conditions."
+        "fees": "Attending worship is separate from an organised visit. Ask church staff about available tours and conditions.",
+        "visitTip": "Take in the full outline from Peace Square before entering. If a service is underway, wait outside and put the camera away during worship.",
+        "routeSteps": [
+          "From Peace Square locate the visitor entrance.",
+          "If admission is allowed, first look along the axis towards the altar, then leave through the signed public exit."
+        ]
       },
       "zh": {
         "title": "圣母君王主教座堂",
@@ -1622,23 +1951,28 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "出发前向接待方核对当天可参观时段，售票、礼拜或活动时间与街道通行不同。",
-        "fees": "参加礼拜与预约导览不同，具体参观项目及收费向教堂工作人员核对。"
+        "fees": "参加礼拜与预约导览不同，具体参观项目及收费向教堂工作人员核对。",
+        "visitTip": "从和平广场先看完整轮廓再进门。碰到礼拜先在外面等，礼拜期间收起相机。",
+        "routeSteps": [
+          "从和平广场找到访客入口，允许入内时先沿中轴看祭坛方向，再由指定公共出口离开。",
+          "获准时在过道拍彩窗，勿靠近祭坛。"
+        ]
       }
     },
     "minutes": "30–50"
   },
   {
     "slug": "museo-del-carnaval",
-    "address": "Cra. 54 #49B-39, Barranquilla, Colombia",
+    "address": "Carrera 54 #49B-03, Barrio Abajo, Barranquilla, Colombia",
     "photo": "/nearby/museo-del-carnaval.webp",
     "source": "https://visit.barranquilla.gov.co/lugares",
     "pictureSource": "https://visit.barranquilla.gov.co/api/media/file?key=assets%2Fimg%2Fplaces%2Ftourism%2F70943102-0858-48be-82b4-096d77364741%2Fel-museo-del-carnaval.jpg",
-    "map": "https://www.google.com/maps/search/?api=1&query=Museo%20del%20Carnaval%20Cra.%2054%20%2349B-39%20Barranquilla%20Colombia",
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo+del+Carnaval%2C+Carrera+54+%2349B-03%2C+Barrio+Abajo%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia",
     "copy": {
       "es": {
         "title": "Museo del Carnaval",
         "body": "Visitar el museo en Barrio Abajo ayuda a separar la fiesta de unos pocos días del trabajo que ocupa todo el año. Trajes, personajes y danzas adquieren contexto cuando después se sale a las calles donde viven y ensayan las agrupaciones.",
-        "route": "Desde la carrera 54 localiza el número 49B-39. Empieza dentro por la presentación del Carnaval y termina el paseo observando los murales que encuentres en las calles abiertas del barrio.",
+        "route": "Desde la carrera 54 localiza el número 49B-03. Empieza dentro por la presentación del Carnaval y termina el paseo observando los murales que encuentres en las calles abiertas del barrio.",
         "management": "Carnaval de Barranquilla: museo y atención de visitantes en Barrio Abajo.",
         "question": "¿Vale la pena fuera de Carnaval?",
         "answer": "El museo ayuda a interpretar los preparativos, personajes y danzas más allá de los días de desfile.",
@@ -1653,13 +1987,18 @@
         "region": "Barranquilla urbana",
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
-        "hours": "El directorio indica martes a sábado 09:00–12:00 y 14:00–16:00; domingo 09:00–16:00 y lunes cerrado. Verifica en taquilla antes de viajar.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "hours": "Martes a domingo, turnos cada hora entre 09:00 y 12:00 y entre 14:00 y 16:00.",
+        "fees": "El museo publica COP 20.000 para adultos y COP 15.000 para menores de 10 años y mayores de 65. Consulta las condiciones del canal de compra antes de pagar.",
+        "visitTip": "Reserva primero el turno del museo y deja las calles de Barrio Abajo para después. Dentro, sigue un personaje desde su traje hasta el espacio en el que aparece en el desfile.",
+        "routeSteps": [
+          "Desde la carrera 54 localiza el número 49B-03.",
+          "Empieza dentro por la presentación del Carnaval y termina el paseo observando los murales que encuentres en las calles abiertas del barrio."
+        ]
       },
       "en": {
         "title": "Carnival Museum",
         "body": "A visit in Barrio Abajo distinguishes the few days of public carnival from the work surrounding it all year. Costumes, characters and dances acquire a second context when you step outside into the neighbourhood where carnival groups live and rehearse.",
-        "route": "On Carrera 54 find number 49B-39. Begin with the museum's introduction, then continue on public streets in Barrio Abajo and look for painted walls along the way.",
+        "route": "On Carrera 54 find number 49B-03. Begin with the museum's introduction, then continue on public streets in Barrio Abajo and look for painted walls along the way.",
         "management": "Carnaval de Barranquilla operates the museum and its visitor service in Barrio Abajo.",
         "question": "Is it worth visiting outside carnival dates?",
         "answer": "The museum explains preparations, characters and dances beyond the parade days.",
@@ -1674,13 +2013,18 @@
         "region": "Urban Barranquilla",
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
-        "hours": "Listed hours are Tuesday–Saturday 09:00–12:00 and 14:00–16:00, Sunday 09:00–16:00, closed Monday. Confirm at the museum before travelling.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "hours": "Tuesday to Sunday, hourly admission from 09:00 to 12:00 and from 14:00 to 16:00.",
+        "fees": "The museum lists COP 20,000 for adults and COP 15,000 for children under 10 and adults over 65. Check eligibility with your ticket seller before paying.",
+        "visitTip": "Book the museum slot first and save the streets of Barrio Abajo for afterwards. Inside, follow one character from its costume to its role in the parade.",
+        "routeSteps": [
+          "On Carrera 54 find number 49B-03.",
+          "Begin with the museum's introduction, then continue on public streets in Barrio Abajo and look for painted walls along the way."
+        ]
       },
       "zh": {
         "title": "狂欢节博物馆",
         "body": "在下城区看博物馆，可以分清节日的几天热闹和全年持续的准备工作。服装、角色与舞蹈在馆内有了初步认识，走出馆门来到表演团体生活排练的街区，又多了一层理解。",
-        "route": "到54大道49B-39号，从馆内对狂欢节的介绍开始；出馆沿下城区公共街道散步，留意途中墙绘。",
+        "route": "到54大道49B-03号，从馆内对狂欢节的介绍开始；出馆沿下城区公共街道散步，留意途中墙绘。",
         "management": "Carnaval de Barranquilla负责下城区馆舍与游客接待。",
         "question": "狂欢节以外也值得去吗？",
         "answer": "馆内能看到游行之外的筹备工作、角色和舞蹈文化。",
@@ -1695,11 +2039,17 @@
         "region": "巴兰基亚市区",
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
-        "hours": "目录列周二至周六09:00至12:00、14:00至16:00，周日09:00至16:00，周一闭馆，请提前向馆方核对。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "hours": "周二至周日，09:00–12:00、14:00–16:00 每小时入场一场。",
+        "fees": "馆方公布成人票 20,000 哥伦比亚比索，10 岁以下儿童及 65 岁以上成人 15,000 比索。付款前查看购票渠道的适用条件。",
+        "visitTip": "先排好博物馆入场时段，再逛巴里奥阿瓦霍街区。馆内可选一个人物追踪，看它穿什么、在游行里怎样出现。",
+        "routeSteps": [
+          "到54大道49B-03号，从馆内对狂欢节的介绍开始；出馆沿下城区公共街道散步，留意途中墙绘。",
+          "馆内经许可拍服饰细节，避开游客肖像。"
+        ]
       }
     },
-    "minutes": "60–90"
+    "minutes": "60–90",
+    "accessSource": "https://museodelcarnavaldebarranquilla.org/el-museo/horarios-y-atencion/"
   },
   {
     "slug": "museo-del-atlantico",
@@ -1727,8 +2077,13 @@
         "region": "Barranquilla urbana",
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
-        "hours": "El directorio registra lunes a viernes 08:00–12:00 y 14:00–16:00. Confirma qué salas abren en cada turno.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "hours": "Lunes a viernes, 08:00–12:00 y 14:00–16:00.",
+        "fees": "Las exposiciones son de entrada libre. Pregunta en recepción qué salas se visitan ese día.",
+        "visitTip": "Aprovecha uno de los dos turnos del día. Durante la pausa del mediodía, recorre solo el exterior para comparar la antigua sede de gobierno con el comercio de la calle.",
+        "routeSteps": [
+          "Busca la fachada de carrera 39 y revisa la programación antes de subir a las salas.",
+          "Regresa a la calle para situar el antiguo edificio público dentro del centro comercial histórico."
+        ]
       },
       "en": {
         "title": "Atlántico Museum",
@@ -1748,8 +2103,13 @@
         "region": "Urban Barranquilla",
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
-        "hours": "The directory lists weekdays 08:00–12:00 and 14:00–16:00. Confirm which galleries are open during each session.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "hours": "Monday to Friday, 08:00–12:00 and 14:00–16:00.",
+        "fees": "The exhibitions are free. Ask at reception which galleries are open that day.",
+        "visitTip": "Use one of the two daily sessions. During the midday break, walk around outside to compare the old government building with the shops along the street.",
+        "routeSteps": [
+          "Find the Carrera 39 facade and check the programme before entering galleries.",
+          "Return to the street to see how the former seat of government fits into the commercial centre."
+        ]
       },
       "zh": {
         "title": "大西洋省博物馆",
@@ -1769,11 +2129,17 @@
         "region": "巴兰基亚市区",
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
-        "hours": "目录列周一至周五08:00至12:00及14:00至16:00，各时段开放展厅请问馆方。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "hours": "周一至周五 08:00–12:00、14:00–16:00。",
+        "fees": "展览免费，抵达后可向接待处询问当天开放的展厅。",
+        "visitTip": "选择上午或下午其中一档入馆。中午闭馆时可以看外观，对照旧政府建筑与街边店铺。",
+        "routeSteps": [
+          "从39大道找到建筑正面，先进门核对当日展厅安排。",
+          "看完回到街上，比较旧省府与周围商业老城的关系。"
+        ]
       }
     },
-    "minutes": "30–50"
+    "minutes": "30–50",
+    "accessSource": "https://visit.barranquilla.gov.co/planes/museo-del-atlantico"
   },
   {
     "slug": "museo-arqueologico-de-pueblos-karib",
@@ -1802,7 +2168,12 @@
         "transport": "Viaja por el corredor Barranquilla–Puerto Colombia hasta la portería de Universidad del Norte. Pregunta por MAPUKA antes de atravesar el control: el acceso de automóviles puede diferir del peatonal.",
         "stay": "Riomar permite combinar el campus con visitas urbanas sin salir de Barranquilla. Puerto Colombia centro resulta más práctico si el muelle y Salgar ocupan el resto del día; prevé transporte para la portería.",
         "hours": "El directorio municipal indica lunes a viernes 09:00–17:30 y sábado 09:00–13:00. El calendario universitario puede afectar la entrada.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Lleva identificación para el control del campus y deja margen entre la portería y el museo. En sala, usa primero el mapa regional para situar las piezas.",
+        "routeSteps": [
+          "Llega a la portería de Uninorte en la vía a Puerto Colombia y solicita la ruta peatonal al MAPUKA.",
+          "Lleva identificación para el control universitario y vuelve por el paso autorizado."
+        ]
       },
       "en": {
         "title": "MAPUKA Archaeology Museum",
@@ -1823,7 +2194,12 @@
         "transport": "Take the Barranquilla–Puerto Colombia corridor to the Universidad del Norte gate. Ask for MAPUKA before passing the checkpoint; vehicle and pedestrian entrances may differ.",
         "stay": "Riomar pairs a campus visit with urban stops in Barranquilla. Central Puerto Colombia is better if the pier and Salgar fill the rest of the day; arrange transport to the university gate.",
         "hours": "The directory lists weekdays 09:00–17:30 and Saturday 09:00–13:00. Campus schedules may affect visitor admission.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "Bring ID for the campus checkpoint and allow time between the gate and the museum. Start with the regional map indoors to orient the objects.",
+        "routeSteps": [
+          "Arrive at the Uninorte gate on the Puerto Colombia road.",
+          "Ask for the campus walking route to MAPUKA, bring ID for the university checkpoint and leave through an authorised gate."
+        ]
       },
       "zh": {
         "title": "MAPUKA加勒比考古博物馆",
@@ -1844,7 +2220,12 @@
         "transport": "沿巴兰基亚至哥伦比亚港走廊抵达北方大学门岗。通过门禁前询问MAPUKA的步行路线，车辆入口和访客步行入口可能不同。",
         "stay": "住里奥马尔便于结合校园和市区参观。若当天还想去码头和萨尔加尔，可住哥伦比亚港镇中心，另安排到大学门岗的交通。",
         "hours": "目录列工作日09:00至17:30、周六09:00至13:00，访客入校仍随校历调整。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "带证件通过校园门岗，给校门到展馆的步行留时间。入馆时先看区域地图，再按地理位置理解展品。",
+        "routeSteps": [
+          "沿哥伦比亚港公路到北方大学门岗，带身份证件询问校内前往MAPUKA的步行线路，参观后从获准开放的校门离开。",
+          "在允许拍摄的厅内同框记录器物与说明牌，遵守闪光灯限制。"
+        ]
       }
     },
     "minutes": "60–90"
@@ -1876,7 +2257,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "El directorio registra lunes a viernes 09:00–16:00 y fines de semana 09:00–16:30. Confirma última admisión con el zoológico.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Antes de entrar, elige en el mapa dos zonas que interesen a los niños. Lleva la pausa para comer a los espacios señalizados y mantén la comida lejos de los recintos.",
+        "routeSteps": [
+          "Desde calle 77 accede por la taquilla, revisa el plano y sigue el circuito público sin tocar barreras.",
+          "Vuelve al punto de entrada por los caminos interiores señalizados."
+        ]
       },
       "en": {
         "title": "Barranquilla Zoo",
@@ -1897,7 +2283,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Listed hours are weekdays 09:00–16:00 and weekends 09:00–16:30. Confirm last admission with the zoo.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "Before entering, pick two areas that interest the children. Use designated places for food breaks and keep visitors’ food away from enclosures.",
+        "routeSteps": [
+          "Enter from Calle 77 through the ticket office, consult the plan and stay on public paths without touching enclosure barriers.",
+          "Return by the marked internal route."
+        ]
       },
       "zh": {
         "title": "巴兰基亚动物园",
@@ -1918,7 +2309,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "目录列工作日09:00至16:00、周末09:00至16:30，末次入园请向园方核对。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "入园前先在地图上挑两个孩子感兴趣的区域。用餐在标识区域进行，把食物留在动物围栏之外。",
+        "routeSteps": [
+          "从77街售票处入园，先看平面图，沿公共游径步行，避免触碰围栏，再按园内指示回到入口。",
+          "在可停留位置用变焦观察，勿敲打玻璃。"
+        ]
       }
     },
     "minutes": "60–90"
@@ -1950,7 +2346,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Haz del monumento tu punto de encuentro. Si recorres las casas de El Prado con niños, cruza por el paso marcado antes de seguir por la acera del barrio.",
+        "routeSteps": [
+          "Llega al cruce con calle 59, atraviesa por el paso peatonal y entra al bulevar.",
+          "Desde el monumento sigue por el lado arbolado y regresa al cruce."
+        ]
       },
       "en": {
         "title": "Founders Park",
@@ -1971,7 +2372,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Use the monument as your meeting point. With children, take the marked crossing before continuing along El Prado’s pavements towards the houses.",
+        "routeSteps": [
+          "At Calle 59 use a marked crossing to enter the boulevard.",
+          "From the monument follow the tree-lined side and return to the crossing."
+        ]
       },
       "zh": {
         "title": "奠基者公园",
@@ -1992,7 +2398,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "以纪念碑为会合点。带孩子继续看埃尔普拉多旧宅时，从有标线的过街处转到街区人行道。",
+        "routeSteps": [
+          "到59街交会处走人行道进入林荫带，从纪念物沿树荫侧步行，再折返过街点。",
+          "在园内步行空间取铭文，不走入车道。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -2024,7 +2435,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Elige entre una visita exterior desde la carrera 54 y una reserva en el hotel. Para apreciar el frente y el arbolado, quédate del lado de la acera pública.",
+        "routeSteps": [
+          "Sigue la acera de carrera 54 hasta el frente del hotel junto a calle 70.",
+          "Contempla los jardines desde el acceso; para entrar al establecimiento consulta a recepción."
+        ]
       },
       "en": {
         "title": "Hotel El Prado heritage frontage",
@@ -2045,7 +2461,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Decide whether you are seeing the exterior from Carrera 54 or making a hotel reservation. Use the public pavement to view the frontage and trees.",
+        "routeSteps": [
+          "Follow the Carrera 54 pavement to the hotel frontage near Calle 70.",
+          "View the gardens from the approach; ask reception before entering hotel premises."
+        ]
       },
       "zh": {
         "title": "普拉多酒店历史立面",
@@ -2066,7 +2487,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先决定是从第 54 大道看外观，还是预订酒店服务。看立面与树木时站在公共人行道上即可。",
+        "routeSteps": [
+          "沿54大道的人行道走到靠近70街的酒店正面，从入口一侧欣赏花园，想进入酒店设施先向前台询问。",
+          "在允许通行的位置斜拍连续的拱与体量。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -2098,7 +2524,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Programa la observación exterior con luz de día. Los servicios privados y los cierres por eventos no siguen un horario común.",
-        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado."
+        "fees": "El paseo exterior por el espacio público no requiere comprar una actividad. Alquileres, transporte y servicios privados se pagan por separado.",
+        "visitTip": "Haz una primera foto de frente y otra desde unos pasos de lado. Así se aprecia el ritmo de las ventanas en la vivienda de la calle 66 sin entrar al jardín.",
+        "routeSteps": [
+          "Ubica calle 66 número 54-43.",
+          "Detente sobre la acera sin entrar al jardín y cambia unos pasos de posición para ver la repetición de los vanos."
+        ]
       },
       "en": {
         "title": "José Blanco House on Calle 66",
@@ -2119,7 +2550,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Plan the exterior walk in daylight. Private facilities and event closures do not follow a common timetable.",
-        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate."
+        "fees": "No booked activity is needed for the public exterior walk. Transport, rentals and private services are separate.",
+        "visitTip": "Take one frontal photo and another a few steps to the side. That shows the window rhythm of the Calle 66 house without entering its garden.",
+        "routeSteps": [
+          "Find Calle 66 number 54-43.",
+          "Remain on the pavement outside the garden and shift a few steps sideways to see the windows repeat."
+        ]
       },
       "zh": {
         "title": "66街何塞·布兰科宅邸",
@@ -2140,7 +2576,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "外观步行建议白天进行，私人设施与临时活动封控各有安排。",
-        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。"
+        "fees": "公共区域外观步行无需购买活动票，交通、租赁及私人服务另计。",
+        "visitTip": "先正拍一张，再向侧面走几步拍一张。这样不用进花园，也能看清第 66 街这座住宅的窗列。",
+        "routeSteps": [
+          "到66街54-43号，在花园外的人行道停下，横向移动几步观察反复出现的窗组，不进入庭院。",
+          "沿同一侧人行道移动，斜拍各个立面分段。"
+        ]
       }
     },
     "minutes": "20–35"
@@ -2172,7 +2613,12 @@
         "transport": "Desde Salgar toma transporte hacia Barranquilla y continúa hasta la dirección indicada. Al apearte confirma el número de calle y carrera antes de iniciar el tramo peatonal; los dos ejes tienen numeraciones diferentes.",
         "stay": "El Prado funciona bien para combinar arquitectura y museos durante varios días. Alojarse en el Centro Histórico reduce el traslado matutino a la Aduana o a San Nicolás; comprueba el acceso nocturno del alojamiento.",
         "hours": "Comprueba la sesión de hoy con el responsable antes de salir. Las horas de taquilla, culto o actividad pueden diferir del acceso a la calle.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Si quieres ver la parte cultural además de comer, pregunta por la agenda antes de tomar mesa. Deja un momento para los retratos y referencias al Grupo de Barranquilla.",
+        "routeSteps": [
+          "Desde la avenida 20 de Julio busca el frente identificado como La Cueva.",
+          "Pregunta qué espacios culturales están abiertos antes de ocupar una mesa o iniciar un recorrido."
+        ]
       },
       "en": {
         "title": "La Cueva literary meeting place",
@@ -2193,7 +2639,12 @@
         "transport": "From Salgar take transport into Barranquilla and continue to the listed address. On arrival check both the calle and carrera numbers before the walk; the two street axes use separate numbering.",
         "stay": "El Prado is convenient for a multi-day itinerary of architecture and museums. The historic centre cuts the morning trip to the customs district or San Nicolás; check the hotel’s evening approach.",
         "hours": "Check today’s visitor session with the venue before leaving. Ticket desk, worship or programme hours can differ from street access.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "If you want the cultural programme as well as a meal, ask about it before taking a table. Leave time for the portraits and references to the Barranquilla Group.",
+        "routeSteps": [
+          "From Avenida 20 de Julio find the frontage signed La Cueva.",
+          "Ask which cultural spaces are open before taking a table or beginning an indoor visit."
+        ]
       },
       "zh": {
         "title": "拉奎瓦文学聚会旧址",
@@ -2214,7 +2665,12 @@
         "transport": "从萨尔加尔搭车进入巴兰基亚市区，再到本页具体地址。下车后分别核对街（Calle）与大道（Carrera）编号，这两类道路的编号不可混看。",
         "stay": "住普拉多适合连续几天看历史建筑与博物馆。住老城则可缩短清晨去海关区或圣尼古拉斯的路程，订房时核对夜间出入路线。",
         "hours": "出发前向接待方核对当天可参观时段，售票、礼拜或活动时间与街道通行不同。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "除了吃饭还想看文化内容的话，先问活动再就座。给人物照片和巴兰基亚文艺团体的资料留一点时间。",
+        "routeSteps": [
+          "从七月二十日大道找到标有La Cueva的正面，先询问文化空间当天开放范围，再决定是否进内参观或用餐。",
+          "室内获准后拍聚会空间全景，避开用餐者特写。"
+        ]
       }
     },
     "minutes": "30–50"
@@ -2246,7 +2702,12 @@
         "transport": "Organiza transporte intermunicipal hasta Usiacurí; al llegar pide la transversal 20 de la Casa Museo. Confirma el regreso antes de entrar al recorrido, especialmente en fin de semana.",
         "stay": "Usiacurí centro facilita llegar a pie a la casa y pasar tiempo en el poblado. Barranquilla (El Prado) ofrece una base urbana para varias excursiones; el día del museo exige ida y vuelta por carretera.",
         "hours": "La ficha turística registra viernes a domingo 13:00–17:00. Confirma disponibilidad de guía antes del traslado a Usiacurí.",
-        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas."
+        "fees": "Solicita la tarifa vigente y las condiciones de reserva en la recepción de este lugar antes de llegar; las visitas guiadas o sesiones especiales pueden tener condiciones distintas.",
+        "visitTip": "Si tienes turno de visita, pon la casa museo por delante de la subida al mirador. Dedica tiempo a las habitaciones familiares antes de pasar a la parte del itinerario exterior.",
+        "routeSteps": [
+          "Haz el traslado a Usiacurí antes de iniciar la caminata.",
+          "Recorre la transversal 20 hasta la casa señalizada y pregunta en la entrada por la visita guiada de las salas."
+        ]
       },
       "en": {
         "title": "Julio Flórez House Museum",
@@ -2267,7 +2728,12 @@
         "transport": "Arrange intermunicipal transport to Usiacurí, then ask for Transversal 20 at the house museum. Confirm your return connection before joining a tour, particularly at weekends.",
         "stay": "Central Usiacurí makes the house and village easy to explore on foot. Barranquilla’s El Prado offers an urban base for several excursions but requires a return road trip on museum day.",
         "hours": "The tourism directory lists Friday–Sunday 13:00–17:00. Check guide availability before travelling to Usiacurí.",
-        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions."
+        "fees": "Ask this venue’s reception for its current admission and booking conditions before arrival. Guided visits and special sessions may have separate conditions.",
+        "visitTip": "If you have a timed visit, put the house museum before the lookout climb. Spend time in the family rooms before moving on to the outdoor part of the day.",
+        "routeSteps": [
+          "Travel to Usiacurí before beginning this walk.",
+          "Follow Transversal 20 to the signed house and ask at the entrance about a guided visit to its rooms."
+        ]
       },
       "zh": {
         "title": "胡利奥·弗洛雷斯故居",
@@ -2288,7 +2754,12 @@
         "transport": "先搭跨市镇交通到乌西亚库里，再问故居所在的20横街。进馆前先确定回程班次，周末尤其需要提前安排。",
         "stay": "住乌西亚库里镇中心方便步行参观故居并探索村镇。住巴兰基亚普拉多适合安排多次短途旅行，但去故居当天须另留往返车程。",
         "hours": "旅游目录列周五至周日13:00至17:00，赴乌西亚库里前联系馆方核对导览。",
-        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。"
+        "fees": "出发前向本场地接待方查询当天票价及预约条件，导览和特别场次可能另行安排。",
+        "visitTip": "如果已有入馆时段，先去故居，再爬观景公园。先看家人生活过的房间，再转到当天的户外行程。",
+        "routeSteps": [
+          "先搭车抵达乌西亚库里再开始步行，沿20横街走到有故居标识的房屋，在入口询问室内导览安排。",
+          "在允许参观的入口处先拍花园与房屋的关系。"
+        ]
       }
     },
     "minutes": "30–50"

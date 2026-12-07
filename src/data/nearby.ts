@@ -12,6 +12,7 @@ type NearbyCopy = (typeof data)[number]['copy']['es'] & {
 type NearbyPlace = Omit<(typeof data)[number], 'copy'> & {
   copy: Record<NearbyLanguage, NearbyCopy>;
   managementSource?: string;
+  accessSource?: string;
 };
 
 export const newNearbyPlaces: NearbyPlace[] = atlantico;
