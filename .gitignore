@@ -45,3 +45,6 @@ next-env.d.ts
 
 # OS metadata
 Thumbs.db
+
+/.open-next/
+/.wrangler/

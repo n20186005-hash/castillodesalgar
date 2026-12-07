@@ -6,11 +6,11 @@
     "press": "Aviso de acceso del 15 de octubre (El Heraldo)"
   },
   "meta": {
-    "title": "Castle Salgar | Atracción Turística en Atlántico, Colombia",
+    "title": "Castillo de Salgar | Atracción Turística en Atlántico, Colombia",
     "description": "Fortaleza histórica de Puerto Colombia, junto al mar Caribe. Acceso restringido durante las obras"
   },
   "header": {
-    "siteName": "Castle Salgar",
+    "siteName": "Castillo de Salgar",
     "home": "Inicio",
     "gallery": "Galería",
     "reviews": "Reseñas",
@@ -18,7 +18,7 @@
     "backToHome": "Volver al Inicio"
   },
   "hero": {
-    "title": "Castle Salgar",
+    "title": "Castillo de Salgar",
     "subtitle": "Fortaleza histórica de Puerto Colombia, junto al mar Caribe.",
     "rating": "4.5",
     "reviewCount": "1,200+",
@@ -28,7 +28,7 @@
   },
   "intro": {
     "title": "Explora el Castillo",
-    "description": "El Castle Salgar se encuentra en el municipio de Puerto Colombia, a unos 20 minutos de Barranquilla. El castillo fue originalmente construido en 1848 sobre las ruinas del antiguo Fuerte de San Antonio (construido por los españoles para monitorear el contrabando marítimo en el Caribe). Conoce la historia del castillo y su entorno en esta guía y en la galería.",
+    "description": "El Castillo de Salgar se encuentra en el municipio de Puerto Colombia, a unos 20 minutos de Barranquilla. El castillo fue originalmente construido en 1848 sobre las ruinas del antiguo Fuerte de San Antonio (construido por los españoles para monitorear el contrabando marítimo en el Caribe). Conoce la historia del castillo y su entorno en esta guía y en la galería.",
     "visitGuide": {
       "title": "Consejos de Visita",
       "items": [
@@ -42,7 +42,7 @@
       "items": [
         "🏰 Fortaleza Militar Centenaria: Una fortaleza militar construida en 1848, originalmente utilizada para monitorear el contrabando en el Caribe. Después de múltiples restauraciones, ahora es un monumento histórico bien conservado.",
         "El restaurante y los espacios de eventos no se anuncian aquí como servicios disponibles. Consulta a la Gobernación antes de planificar una visita.",
-        "El castillo se alza en la costa caribeña de Puerto Colombia. Las vistas forman parte de su entorno, pero el acceso al mirador no está confirmado."
+        "El castillo se alza en la costa caribeña de Puerto Colombia. Para disfrutar del paisaje costero, utiliza los espacios públicos habilitados."
       ]
     },
     "items": [
@@ -56,7 +56,7 @@
       },
       {
         "title": "Entorno caribeño",
-        "description": "El castillo se alza en la costa caribeña de Puerto Colombia. Las vistas forman parte de su entorno, pero el acceso al mirador no está confirmado."
+        "description": "El castillo se alza en la costa caribeña de Puerto Colombia. Para disfrutar del paisaje costero, utiliza los espacios públicos habilitados."
       }
     ]
   },
@@ -72,7 +72,7 @@
     "supplements": [
       "El castillo está en Puerto Colombia. El mapa identifica el monumento; no indica que esté habilitado para visitas.",
       "No cruces barreras ni entres en zonas de obra; respeta las indicaciones oficiales.",
-      "El castillo se alza en la costa caribeña de Puerto Colombia. Las vistas forman parte de su entorno, pero el acceso al mirador no está confirmado."
+      "El castillo se alza en la costa caribeña de Puerto Colombia. Para disfrutar del paisaje costero, utiliza los espacios públicos habilitados."
     ],
     "scheduleTitle": "Acceso durante la restauración",
     "scheduleItems": [
@@ -102,12 +102,12 @@
     ]
   },
   "knowledge": {
-    "title": "Descubre el Encanto de Castle Salgar",
+    "title": "Descubre el Encanto de Castillo de Salgar",
     "sections": [
       {
         "id": "history",
         "title": "Historia y Cultura",
-        "content": "El Castle Salgar es una fortaleza militar de gran valor histórico, construida en 1848. Fue testigo de los cambios históricos en la región caribeña de Colombia, desde un bastión militar colonial español hasta un destino turístico moderno."
+        "content": "El Castillo de Salgar es una fortaleza militar de gran valor histórico, construida en 1848. Fue testigo de los cambios históricos en la región caribeña de Colombia, desde un bastión militar colonial español hasta un destino turístico moderno."
       },
       {
         "id": "architecture",
@@ -117,14 +117,14 @@
       {
         "id": "location",
         "title": "Ubicación y Transporte",
-        "content": "El Castle Salgar se encuentra en el municipio de Puerto Colombia, Atlántico, Colombia, a unos 20 minutos de Barranquilla, con transporte conveniente, convirtiéndose en una opción ideal para el turismo en la región caribeña de Colombia."
+        "content": "El Castillo de Salgar se encuentra en el municipio de Puerto Colombia, Atlántico, Colombia, a unos 20 minutos de Barranquilla, con transporte conveniente, convirtiéndose en una opción ideal para el turismo en la región caribeña de Colombia."
       }
     ]
   },
   "basicInfo": {
     "title": "Datos Rápidos (Quick Facts)",
     "officialName": "Nombre Oficial",
-    "officialNameValue": "Castle Salgar",
+    "officialNameValue": "Castillo de Salgar",
     "type": "Tipo de Atracción",
     "typeValue": "Monumento Histórico / Restaurante / Lugar de Eventos",
     "country": "País",
@@ -182,13 +182,13 @@
   "transport": {
     "title": "Cómo Llegar",
     "airport": "Aeropuerto de referencia",
-    "airportDesc": "Solo después de que se confirme la reapertura: El aeropuerto más cercano a Castle Salgar es el Aeropuerto Internacional Ernesto Cortissoz (BAQ). Al llegar, puedes tomar un taxi o servicio de transporte para ir al municipio de Puerto Colombia, luego dirigirte a Castle Salgar. El viaje es de aproximadamente 30 minutos a 1 hora directamente al castillo, que es la forma más eficiente de llegar.",
+    "airportDesc": "Solo después de que se confirme la reapertura: El aeropuerto más cercano a Castillo de Salgar es el Aeropuerto Internacional Ernesto Cortissoz (BAQ). Al llegar, puedes tomar un taxi o servicio de transporte para ir al municipio de Puerto Colombia, luego dirigirte a Castillo de Salgar. El viaje es de aproximadamente 30 minutos a 1 hora directamente al castillo, que es la forma más eficiente de llegar.",
     "selfDrive": "En Coche",
-    "selfDriveDesc": "Solo después de que se confirme la reapertura: Desde el centro de Barranquilla, sigue el camino por aproximadamente 20 minutos para llegar a Castle Salgar.",
+    "selfDriveDesc": "Solo después de que se confirme la reapertura: Desde el centro de Barranquilla, sigue el camino por aproximadamente 20 minutos para llegar a Castillo de Salgar.",
     "bus": "🚌 Transporte Público (Desde el centro de Barranquilla)",
     "busDesc": "Solo después de que se confirme la reapertura: Desde el centro de Barranquilla, puedes tomar autobuses o taxi al municipio de Puerto Colombia, luego caminar o tomar un taxi al castillo. Se recomienda consultar a la gente local para obtener rutas de autobús específicas y horarios.",
     "intercity": "Dentro de la Región",
-    "intercityDesc": "Solo después de que se confirme la reapertura: El Castle Salgar está ubicado en el municipio de Puerto Colombia, fácilmente accesible desde el centro de Barranquilla.",
+    "intercityDesc": "Solo después de que se confirme la reapertura: El Castillo de Salgar está ubicado en el municipio de Puerto Colombia, fácilmente accesible desde el centro de Barranquilla.",
     "cycling": "Otras Opciones",
     "cyclingDesc": "Puede alquilar transporte en Barranquilla o tomar un taxi para explorar y apreciar mejor el paisaje caribeño.",
     "tips": "Consejos de Viaje",
@@ -196,7 +196,7 @@
     "addressTitle": "📍 Dirección",
     "addressValue": "Cl. 9 #1316, Salgar, Puerto Colombia, Atlántico",
     "taxiTitle": "Taxi",
-    "taxiDesc": "Solo después de que se confirme la reapertura: No importa desde dónde salgas en Barranquilla, tomar un taxi directamente hasta Castle Salgar es la forma más rápida y sin esfuerzo.",
+    "taxiDesc": "Solo después de que se confirme la reapertura: No importa desde dónde salgas en Barranquilla, tomar un taxi directamente hasta Castillo de Salgar es la forma más rápida y sin esfuerzo.",
     "metroTitle": "🚌 Transporte Público",
     "metroDesc": "Solo después de que se confirme la reapertura: Desde el centro de Barranquilla, puedes tomar autobuses al municipio de Puerto Colombia, luego tomar un taxi al castillo.",
     "airportTitle": "✈️ Transporte desde el Aeropuerto",
@@ -215,7 +215,7 @@
     "title": "Fotos Impresionantes",
     "subtitle": "Sienta el Encanto Histórico de la Región Caribeña de Colombia",
     "captions": [
-      "Vista Panorámica de Castle Salgar",
+      "Vista Panorámica de Castillo de Salgar",
       "Exterior del Castillo",
       "Detalles de Arquitectura Histórica",
       "Vistas del Mar Caribe",
@@ -302,7 +302,7 @@
     "nearby2Desc": "🚗 Aproximadamente 20 minutos"
   },
   "footer": {
-    "rights": "© 2026 Castle Salgar. Todos los derechos reservados.",
+    "rights": "© 2026 Castillo de Salgar. Todos los derechos reservados.",
     "privacy": "Política de Privacidad",
     "terms": "Términos de Servicio",
     "cookies": "Configuración de Cookies",
@@ -380,9 +380,9 @@
     ]
   },
   "about": {
-    "title": "Acerca de Castle Salgar",
+    "title": "Acerca de Castillo de Salgar",
     "introTitle": "Introducción",
-    "introText": "Castle Salgar es un monumento histórico ubicado en Puerto Colombia, Atlántico, Colombia. Construido en 1848, originalmente sirvió como fortaleza militar y estación de control aduanero para monitorear el comercio marítimo en la región del Caribe.",
+    "introText": "Castillo de Salgar es un monumento histórico ubicado en Puerto Colombia, Atlántico, Colombia. Construido en 1848, originalmente sirvió como fortaleza militar y estación de control aduanero para monitorear el comercio marítimo en la región del Caribe.",
     "managementTitle": "Información de Gestión",
     "managedBy": "Gestionado por",
     "managementOrg": "Gobierno del Departamento del Atlántico, Colombia",
@@ -392,7 +392,7 @@
     "websiteText": "Visitar el sitio web del Gobierno del Atlántico",
     "websiteUrl": "https://www.atlantico.gov.co/",
     "historyTitle": "Antecedentes Históricos",
-    "historyText": "La historia de Castle Salgar se remonta al período colonial español. Originalmente, los españoles construyeron el Fuerte de San Antonio aquí para monitorear el contrabando marítimo en el Caribe. En 1848, Castle Salgar fue construido sobre las ruinas del Fuerte de San Antonio.\n\nEn su historia posterior, fue utilizado como estación de control aduanero, prisión, campamento de refugiados e incluso una escuela. Después de perder sus funciones prácticas como aduana, el castillo fue abandonado por más de 60 años. A partir de la década de 1940, se llevaron a cabo múltiples restauraciones a gran escala. Especialmente en los últimos años, el gobierno local ha realizado transformaciones masivas para convertirlo en un destino turístico de clase mundial."
+    "historyText": "La historia de Castillo de Salgar se remonta al período colonial español. Originalmente, los españoles construyeron el Fuerte de San Antonio aquí para monitorear el contrabando marítimo en el Caribe. En 1848, Castillo de Salgar fue construido sobre las ruinas del Fuerte de San Antonio.\n\nEn su historia posterior, fue utilizado como estación de control aduanero, prisión, campamento de refugiados e incluso una escuela. Después de perder sus funciones prácticas como aduana, el castillo fue abandonado por más de 60 años. A partir de la década de 1940, se llevaron a cabo múltiples restauraciones a gran escala. Especialmente en los últimos años, el gobierno local ha realizado transformaciones masivas para convertirlo en un destino turístico de clase mundial."
   },
   "historyTimeline": {
     "title": "Orígenes Históricos: De Fortaleza Militar a Destino Turístico",
@@ -405,9 +405,9 @@
       },
       {
         "year": "1848",
-        "title": "Castle Salgar Construido",
+        "title": "Castillo de Salgar Construido",
         "plaque": "Construcción del Castillo",
-        "description": "Sobre las ruinas del Fuerte de San Antonio, se construyó Castle Salgar. Originalmente sirvió como fortaleza militar y estación de control aduanero para controlar el comercio marítimo en la región del Caribe."
+        "description": "Sobre las ruinas del Fuerte de San Antonio, se construyó Castillo de Salgar. Originalmente sirvió como fortaleza militar y estación de control aduanero para controlar el comercio marítimo en la región del Caribe."
       },
       {
         "year": "Finales del Siglo XIX - Principios del Siglo XX",
@@ -430,7 +430,7 @@
     ]
   },
   "officialManagement": {
-    "title": "Acerca de Castle Salgar",
+    "title": "Acerca de Castillo de Salgar",
     "text": "Fortaleza histórica de Puerto Colombia, junto al mar Caribe. Acceso restringido durante las obras"
   },
   "cookieSettings": {
@@ -484,7 +484,7 @@
     "geology": {
       "title": "Geografía y Ubicación: Fortaleza Histórica en la Costa del Caribe",
       "subtitle1": "Ubicación Geográfica: Bastión Costero de Atlántico",
-      "desc1": "El Castle Salgar se encuentra en el municipio de Puerto Colombia, Atlántico, en la costa del Caribe. Esta ubicación geográfica fue ventajosa para controlar el comercio marítimo y monitorear las actividades de contrabando.",
+      "desc1": "El Castillo de Salgar se encuentra en el municipio de Puerto Colombia, Atlántico, en la costa del Caribe. Esta ubicación geográfica fue ventajosa para controlar el comercio marítimo y monitorear las actividades de contrabando.",
       "subtitle2": "Características Climáticas: Clima Tropical",
       "desc2": "La región de Puerto Colombia tiene un clima tropical con temperaturas altas durante todo el año y luz solar fuerte. Las hermosas vistas del Mar Caribe y el clima cálido atraen a muchos turistas a visitar."
     },
@@ -501,17 +501,17 @@
   },
   "didYouKnow": {
     "title": "💡 Huevo de Pascua Oculto: ¿Sabías que...?",
-    "description": "¡Las paredes exteriores de Castle Salgar están pintadas con una pintura amarilla muy brillante y hermosa, y se mantienen con una frecuencia muy alta de repintado! Este color brillante crea un hermoso contraste con las aguas azules del Mar Caribe, convirtiéndose en una característica distintiva del castillo."
+    "description": "¡Las paredes exteriores de Castillo de Salgar están pintadas con una pintura amarilla muy brillante y hermosa, y se mantienen con una frecuencia muy alta de repintado! Este color brillante crea un hermoso contraste con las aguas azules del Mar Caribe, convirtiéndose en una característica distintiva del castillo."
   },
   "faq": {
     "title": "Preguntas Frecuentes (FAQ)",
     "items": [
       {
-        "question": "¿Es Castle Salgar un edificio moderno?",
+        "question": "¿Es Castillo de Salgar un edificio moderno?",
         "answer": "La edificación actual data del siglo XIX. La Gobernación del Atlántico anunció intervenciones de conservación en 2026. Utiliza únicamente los sectores que las autoridades hayan reabierto expresamente."
       },
       {
-        "question": "¿Cuáles son los horarios de apertura de Castle Salgar?",
+        "question": "¿Cuáles son los horarios de apertura de Castillo de Salgar?",
         "answer": "No hay un horario de visita confirmado durante las obras."
       },
       {
@@ -519,11 +519,11 @@
         "answer": "No hay una tarifa de visita confirmada durante las obras."
       },
       {
-        "question": "¿Cómo llegar a Castle Salgar?",
+        "question": "¿Cómo llegar a Castillo de Salgar?",
         "answer": "El castillo está en Puerto Colombia. El mapa identifica el monumento; no indica que esté habilitado para visitas."
       },
       {
-        "question": "¿Es Castle Salgar adecuado para viajes familiares?",
+        "question": "¿Es Castillo de Salgar adecuado para viajes familiares?",
         "answer": "No cruces barreras ni entres en zonas de obra; respeta las indicaciones oficiales."
       }
     ]

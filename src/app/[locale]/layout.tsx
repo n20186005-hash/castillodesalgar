@@ -94,19 +94,19 @@ export default async function LocaleLayout({
                 {
                   "@type": "ListItem",
                   "position": 1,
-                  "name": "Colombia",
+                  "name": locale === "zh" ? "哥伦比亚" : "Colombia",
                   "item": `${baseUrl}/`
                 },
                 {
                   "@type": "ListItem",
                   "position": 2,
-                  "name": "Atlántico",
+                  "name": locale === "zh" ? "大西洋省" : "Atlántico",
                   "item": `${baseUrl}/`
                 },
                 {
                   "@type": "ListItem",
                   "position": 3,
-                  "name": "Puerto Colombia",
+                  "name": locale === "zh" ? "哥伦比亚港" : "Puerto Colombia",
                   "item": `${baseUrl}/`
                 }
               ]
