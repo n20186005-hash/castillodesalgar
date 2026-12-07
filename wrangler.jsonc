@@ -10,5 +10,6 @@
   "services": [
     { "binding": "WORKER_SELF_REFERENCE", "service": "castillodesalgar" }
   ],
+  "observability": { "enabled": true },
   "keep_vars": true
 }

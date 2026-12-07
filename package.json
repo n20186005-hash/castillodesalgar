@@ -11,7 +11,7 @@
     "deploy:worker": "opennextjs-cloudflare deploy"
   },
   "dependencies": {
-    "next": "16.5.0",
+    "next": "16.3.3",
     "next-intl": "^4.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
