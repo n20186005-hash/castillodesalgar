@@ -20,7 +20,7 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   const link = (language: string) => getBaseUrl() + '/' + language + '/nearby/' + slug;
   return { title: copy.title + ' | Atlántico', description: copy.body, alternates: {
     canonical: link(locale), languages: {es: link('es'), en: link('en'), zh: link('zh'), 'x-default': link('es')}
-  }, openGraph: { title: copy.title, description: copy.body, url: link(locale), images: [getBaseUrl()+place.photo] }};
+  }, openGraph: { title: copy.title, description: copy.body, url: link(locale), images: [new URL(place.photo, getBaseUrl()).href] }};
 }
 const labels = {
   en: {
@@ -28,21 +28,21 @@ const labels = {
     local: 'Local name', address: 'Address or entrance', region: 'Area', time: 'Suggested stay', minutes: 'minutes',
     hours: 'Opening hours', fees: 'Tickets and costs', transport: 'Getting there', history: 'What to look for',
     viewpoints: 'Photo viewpoints', stay: 'Where to stay', gallery: 'Photographs', reviews: 'Visitor reviews',
-    readReviews: 'Read current reviews on Google Maps', directions: 'Directions and map', checked: 'Source checked 24 November 2026',
+    readReviews: 'Read current reviews on Google Maps', directions: 'Directions and map',
   },
   es: {
     explore: 'Explorar', about: 'Gestión y acceso', facts: 'Datos para la visita',
     local: 'Nombre local', address: 'Dirección o entrada', region: 'Zona', time: 'Estancia sugerida', minutes: 'minutos',
     hours: 'Horario de apertura', fees: 'Entradas y precios', transport: 'Cómo llegar', history: 'Detalles para observar',
     viewpoints: 'Puntos para fotografiar', stay: 'Dónde alojarse', gallery: 'Fotografías', reviews: 'Opiniones de visitantes',
-    readReviews: 'Leer opiniones actuales en Google Maps', directions: 'Dirección y mapa', checked: 'Fuente consultada el 24 de noviembre de 2026',
+    readReviews: 'Leer opiniones actuales en Google Maps', directions: 'Dirección y mapa',
   },
   zh: {
     explore: '探索', about: '管理与参观范围', facts: '基础信息', local: '当地名称', address: '地址或入口',
     region: '所在地区', time: '建议停留', minutes: '分钟', hours: '开放时间', fees: '门票与费用',
     transport: '交通方式', history: '历史与现场看点', viewpoints: '拍照机位', stay: '住宿建议',
     gallery: '实景照片', reviews: '游客评价', readReviews: '在 Google 地图查看最新游客评价',
-    directions: '交通指南与地图', checked: '资料核对日期 2026年11月24日',
+    directions: '交通指南与地图',
   },
 };
 function GuideSection({title,children}:{title:string;children:ReactNode}) {
@@ -93,6 +93,6 @@ export default async function PlacePage({params}: Props) {
     <GuideSection title={t.faq}><dl>{questions.map(([q,a])=><div className="my-5" key={q}><dt className="font-semibold">{q}</dt><dd>{a}</dd></div>)}</dl></GuideSection>
     <div className="flex gap-4 flex-wrap">{(['es','en','zh'] as const).map(language=><a lang={language} hrefLang={language} key={language} className="underline" href={'/'+language+'/nearby/'+slug}>{({es:'Español',en:'English',zh:'中文'})[language]}</a>)}</div>
     <p className="mt-6">{t.next} · <a className="underline" href={'/'+locale+'/nearby/'+next.slug}>{next.copy[locale].title}</a></p>
-    <p className="mt-5 text-sm"><a className="underline" href={place.source}>{t.source}</a> · {l.checked}</p>
+    <p className="mt-5 text-sm"><a className="underline" href={place.source}>{t.source}</a></p>
   </main><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structured).replace(/</g,'\\u003c')}}/><Footer/></>;
 }
