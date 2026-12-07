@@ -20,7 +20,7 @@ export async function generateMetadata({params}: Props): Promise<Metadata> {
   const link = (language: string) => getBaseUrl() + '/' + language + '/nearby/' + slug;
   return { title: copy.title + ' | Atlántico', description: copy.body, alternates: {
     canonical: link(locale), languages: {es: link('es'), en: link('en'), zh: link('zh'), 'x-default': link('es')}
-  }, openGraph: { title: copy.title, description: copy.body, url: link(locale), images: [new URL(place.photo, getBaseUrl()).href] }};
+  }, openGraph: { title: copy.title, description: copy.body, url: link(locale), images: [getBaseUrl() + place.photo] }};
 }
 const labels = {
   en: {
