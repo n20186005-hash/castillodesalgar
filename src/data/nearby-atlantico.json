@@ -26,7 +26,13 @@
         "fees": "El paseo exterior es gratuito.",
         "transport": "Desde Salgar, organiza un traslado por carretera con regreso acordado hasta Parque Mirador de Usiacurí (Usiacurí).",
         "stay": "Para recorrer el pueblo sin prisa, busca alojamiento en el casco urbano. Si vuelves a la costa, acuerda primero el regreso al hotel.",
-        "caption": "Vista de Parque Mirador de Usiacurí"
+        "caption": "Vista de Parque Mirador de Usiacurí",
+        "visitTip": "Empieza antes del calor si planeas completar las 287 gradas. Con un grupo de ritmos distintos, fija la plaza principal como punto de reunión.",
+        "routeSteps": [
+          "Entra por la plaza de recibo",
+          "Busca la vista del mural desde la plaza principal",
+          "Sube por las plazas sucesivas hasta la figura del Sagrado Corazón"
+        ]
       },
       "en": {
         "title": "Usiacurí Lookout Park",
@@ -47,7 +53,13 @@
         "fees": "There is no charge for the outdoor walk.",
         "transport": "From Salgar, arrange road transport and a return pickup at Parque Mirador de Usiacurí (Usiacurí).",
         "stay": "Stay in town for a slower visit. If you are returning to the coast, arrange the ride back to your hotel before setting out.",
-        "caption": "View of Usiacurí Lookout Park"
+        "caption": "View of Usiacurí Lookout Park",
+        "visitTip": "Start before the heat if you plan to climb all 287 steps. If people are walking at different speeds, agree to meet at the main plaza.",
+        "routeSteps": [
+          "Begin at the reception plaza",
+          "See the rooftop mural from the main plaza",
+          "Climb through the successive terraces to the Sacred Heart statue"
+        ]
       },
       "zh": {
         "title": "乌西亚库里观景公园",
@@ -68,7 +80,13 @@
         "fees": "户外步行免费。",
         "transport": "从萨尔加尔走公路前往，提前和司机约好返程，导航时使用具体目的地 Parque Mirador de Usiacurí (Usiacurí).",
         "stay": "想慢慢逛镇上，可住镇中心；若住海边，先安排好回酒店的车。",
-        "caption": "实景：乌西亚库里观景公园"
+        "caption": "实景：乌西亚库里观景公园",
+        "visitTip": "计划走完 287 级台阶的话，趁天气凉快时开始。同行者步速不一，可以约在主广场会合。",
+        "routeSteps": [
+          "从入口广场开始",
+          "到主广场看屋顶壁画",
+          "逐级走过各层广场，到圣心像前结束"
+        ]
       }
     },
     "minutes": "45–75"
@@ -100,7 +118,13 @@
         "fees": "El paseo exterior es gratuito.",
         "transport": "Desde Salgar, organiza un traslado por carretera con regreso acordado hasta Gran Nido de Luriza (Usiacurí).",
         "stay": "Para recorrer el pueblo sin prisa, busca alojamiento en el casco urbano. Si vuelves a la costa, acuerda primero el regreso al hotel.",
-        "caption": "Vista de Gran Nido de Luriza"
+        "caption": "Vista de Gran Nido de Luriza",
+        "visitTip": "Visita primero el mural de los techos desde el mirador y después busca las aves en la superficie curva del tanque, en Las Delicias.",
+        "routeSteps": [
+          "Llega al barrio Las Delicias",
+          "Localiza el tanque desde la calle pública",
+          "Cruza en un punto peatonal para apreciar otro ángulo antes de volver"
+        ]
       },
       "en": {
         "title": "Gran Nido de Luriza",
@@ -121,7 +145,13 @@
         "fees": "There is no charge for the outdoor walk.",
         "transport": "From Salgar, arrange road transport and a return pickup at Gran Nido de Luriza (Usiacurí).",
         "stay": "Stay in town for a slower visit. If you are returning to the coast, arrange the ride back to your hotel before setting out.",
-        "caption": "View of Gran Nido de Luriza"
+        "caption": "View of Gran Nido de Luriza",
+        "visitTip": "See the rooftop mural from the lookout first, then look for its bird motif on the curved water tank in Las Delicias.",
+        "routeSteps": [
+          "Arrive in Las Delicias",
+          "Locate the tank from the public street",
+          "Use a pedestrian crossing to see the other angle before returning"
+        ]
       },
       "zh": {
         "title": "卢里萨巨鸟巢壁画",
@@ -142,7 +172,13 @@
         "fees": "户外步行免费。",
         "transport": "从萨尔加尔走公路前往，提前和司机约好返程，导航时使用具体目的地 Gran Nido de Luriza (Usiacurí).",
         "stay": "想慢慢逛镇上，可住镇中心；若住海边，先安排好回酒店的车。",
-        "caption": "实景：卢里萨巨鸟巢壁画"
+        "caption": "实景：卢里萨巨鸟巢壁画",
+        "visitTip": "先在观景公园看屋顶壁画，再到拉斯德利西亚斯街区找水塔曲面上呼应的鸟类图案。",
+        "routeSteps": [
+          "抵达拉斯德利西亚斯街区",
+          "从公共道路找到水塔",
+          "经步行过街处换角度观察，再沿原路返回"
+        ]
       }
     },
     "minutes": "15–25"
@@ -174,7 +210,13 @@
         "fees": "El paseo exterior es gratuito.",
         "transport": "Desde Salgar, organiza un traslado por carretera con regreso acordado hasta Parque Mirador de Tubará (Tubará).",
         "stay": "Para recorrer el pueblo sin prisa, busca alojamiento en el casco urbano. Si vuelves a la costa, acuerda primero el regreso al hotel.",
-        "caption": "Vista de Parque Mirador de Tubará"
+        "caption": "Vista de Parque Mirador de Tubará",
+        "visitTip": "Dedica la primera parte de la visita al casco de Tubará y deja el mirador para la luz de la tarde. Fija aquí la recogida si vas a continuar hacia el litoral.",
+        "routeSteps": [
+          "Empieza por la plazoleta",
+          "Sigue la baranda para distinguir pueblo y lomas",
+          "Vuelve por la zona de bancos"
+        ]
       },
       "en": {
         "title": "Tubará Lookout Park",
@@ -195,7 +237,13 @@
         "fees": "There is no charge for the outdoor walk.",
         "transport": "From Salgar, arrange road transport and a return pickup at Parque Mirador de Tubará (Tubará).",
         "stay": "Stay in town for a slower visit. If you are returning to the coast, arrange the ride back to your hotel before setting out.",
-        "caption": "View of Tubará Lookout Park"
+        "caption": "View of Tubará Lookout Park",
+        "visitTip": "Spend the first part of the visit in central Tubará and save the lookout for afternoon light. Set your pickup point here if you are continuing to the coast.",
+        "routeSteps": [
+          "Start in the plaza",
+          "Follow the railing for separate views of town and hills",
+          "Return via the benches"
+        ]
       },
       "zh": {
         "title": "图瓦拉观景公园",
@@ -216,7 +264,13 @@
         "fees": "户外步行免费。",
         "transport": "从萨尔加尔走公路前往，提前和司机约好返程，导航时使用具体目的地 Parque Mirador de Tubará (Tubará).",
         "stay": "想慢慢逛镇上，可住镇中心；若住海边，先安排好回酒店的车。",
-        "caption": "实景：图瓦拉观景公园"
+        "caption": "实景：图瓦拉观景公园",
+        "visitTip": "先逛图瓦拉镇中心，把观景公园留给午后光线。接下来要去海边的话，可把返程接车点约在公园入口。",
+        "routeSteps": [
+          "先到广场",
+          "沿栏杆看镇区与丘陵的不同方向",
+          "经长椅区返回"
+        ]
       }
     },
     "minutes": "25–45"
@@ -250,12 +304,13 @@
         "a1": "El paseo por el malecón es libre.",
         "hours": "El paseo se realiza desde el exterior del faro.",
         "fees": "El paseo por el malecón es libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "El faro fue desarrollado por Tecnoglass. La Alcaldía de Puerto Colombia informa sobre el acceso al espacio público del malecón y sus cierres por eventos.",
         "transport": "Desde el Castillo de Salgar, toma transporte local hasta Extremo de Miramar, Malecón del Mar. En el casco, los lugares del frente marítimo se enlazan a pie por la plaza.",
         "region": "Puerto Colombia",
         "stay": "Alójate en el casco de Puerto Colombia para caminar entre plaza, estación y muelle; Salgar conviene si tu primera parada es el castillo.",
         "localAddress": "Extremo de Miramar, Malecón del Mar",
-        "caption": "Fotografía del lugar: Faro Ventana de Sueños"
+        "caption": "Fotografía del lugar: Faro Ventana de Sueños",
+        "visitTip": "Llega con luz para distinguir los paneles y quédate hasta que empiece a oscurecer si ya tienes resuelto el regreso. Deja el muelle histórico para el tramo anterior."
       },
       "en": {
         "title": "Ventana de Sueños Lighthouse",
@@ -278,12 +333,13 @@
         "a1": "The seafront promenade is free to visit.",
         "hours": "This walk takes in the outside of the lighthouse.",
         "fees": "The seafront promenade is free to visit.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Tecnoglass developed the lighthouse. The municipality of Puerto Colombia provides public access and event closure notices for the promenade.",
         "transport": "From Salgar Castle, take local transport to Extremo de Miramar, Malecón del Mar. In the town centre, the waterfront stops link on foot via the square.",
         "region": "Puerto Colombia",
         "stay": "Stay in central Puerto Colombia for walks between the square, station and pier. Salgar is convenient for a castle-first itinerary.",
         "localAddress": "Extremo de Miramar, Malecón del Mar",
-        "caption": "Photograph of the site: Ventana de Sueños Lighthouse"
+        "caption": "Photograph of the site: Ventana de Sueños Lighthouse",
+        "visitTip": "Arrive in daylight to see the panels. Stay until dusk if your return is arranged. Visit the historic pier earlier on the same walk."
       },
       "zh": {
         "title": "梦想之窗灯塔",
@@ -306,12 +362,13 @@
         "a1": "海滨步道免费。",
         "hours": "游览路线以灯塔外观为主。",
         "fees": "海滨步道免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "灯塔由特克诺格拉斯兴建。哥伦比亚港市政府发布海滨长廊公共区域的通行和活动封闭公告。",
         "transport": "从萨尔加尔城堡搭当地交通到 海滨长廊米拉马尔端。镇中心的海滨景点可经广场步行衔接。",
         "region": "哥伦比亚港",
         "stay": "住哥伦比亚港镇中心方便步行串起主广场、旧站和码头；如果第一站是城堡，住萨尔加尔更顺路。",
         "localAddress": "海滨长廊米拉马尔端",
-        "caption": "景点实景：梦想之窗灯塔"
+        "caption": "景点实景：梦想之窗灯塔",
+        "visitTip": "趁天亮看玻璃分块。若已安排好返程，可以等天色渐暗。历史码头放在同一条步行线路的前一段。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Faro+Ventana+de+Sue%C3%B1os+Miramar%2C+Puerto+Colombia%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -350,7 +407,8 @@
         "region": "Puerto Colombia",
         "stay": "Alójate en el casco de Puerto Colombia para caminar entre plaza, estación y muelle; Salgar conviene si tu primera parada es el castillo.",
         "localAddress": "Plaza Principal, antigua estación del Ferrocarril de Bolívar",
-        "caption": "Fotografía del lugar: Estación del Ferrocarril de Bolívar"
+        "caption": "Fotografía del lugar: Estación del Ferrocarril de Bolívar",
+        "visitTip": "Mira primero la estación en tierra y luego camina al muelle. Así se aprecia la transición entre el tramo ferroviario y la llegada de barcos."
       },
       "en": {
         "title": "Bolívar Railway Station",
@@ -378,7 +436,8 @@
         "region": "Puerto Colombia",
         "stay": "Stay in central Puerto Colombia for walks between the square, station and pier. Salgar is convenient for a castle-first itinerary.",
         "localAddress": "Plaza Principal, antigua estación del Ferrocarril de Bolívar",
-        "caption": "Photograph of the site: Bolívar Railway Station"
+        "caption": "Photograph of the site: Bolívar Railway Station",
+        "visitTip": "See the station on land first and then walk to the pier. In that order you can read the connection between railway and shipping."
       },
       "zh": {
         "title": "玻利瓦尔铁路旧站",
@@ -406,7 +465,8 @@
         "region": "哥伦比亚港",
         "stay": "住哥伦比亚港镇中心方便步行串起主广场、旧站和码头；如果第一站是城堡，住萨尔加尔更顺路。",
         "localAddress": "主广场旁的玻利瓦尔铁路旧站",
-        "caption": "景点实景：玻利瓦尔铁路旧站"
+        "caption": "景点实景：玻利瓦尔铁路旧站",
+        "visitTip": "先看陆侧旧站，再走向历史码头。按这个顺序走，更容易理解铁路运输怎样接上海轮。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Antigua+Estaci%C3%B3n+del+Ferrocarril+de+Bol%C3%ADvar%2C+Puerto+Colombia%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -440,12 +500,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Gobernación del Atlántico ejecutó la rehabilitación de la plaza. La Alcaldía de Puerto Colombia informa sobre su uso público y cierres por actividades.",
         "transport": "Desde el Castillo de Salgar, toma transporte local hasta Calle 3 y carrera 4 peatonal, Plaza Principal. En el casco, los lugares del frente marítimo se enlazan a pie por la plaza.",
         "region": "Puerto Colombia",
         "stay": "Alójate en el casco de Puerto Colombia para caminar entre plaza, estación y muelle; Salgar conviene si tu primera parada es el castillo.",
         "localAddress": "Calle 3 y carrera 4 peatonal, Plaza Principal",
-        "caption": "Fotografía del lugar: Plaza Francisco Javier Cisneros"
+        "caption": "Fotografía del lugar: Plaza Francisco Javier Cisneros",
+        "visitTip": "Si vas con niños, acuerda un punto de encuentro junto a una escultura de la plaza antes de continuar hacia el muelle, donde cambia el trazado peatonal."
       },
       "en": {
         "title": "Francisco Javier Cisneros Square",
@@ -468,12 +529,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "The Atlántico department carried out the square’s renovation. The municipality of Puerto Colombia provides notices on public access and event closures.",
         "transport": "From Salgar Castle, take local transport to Calle 3 y carrera 4 peatonal, Plaza Principal. In the town centre, the waterfront stops link on foot via the square.",
         "region": "Puerto Colombia",
         "stay": "Stay in central Puerto Colombia for walks between the square, station and pier. Salgar is convenient for a castle-first itinerary.",
         "localAddress": "Calle 3 y carrera 4 peatonal, Plaza Principal",
-        "caption": "Photograph of the site: Francisco Javier Cisneros Square"
+        "caption": "Photograph of the site: Francisco Javier Cisneros Square",
+        "visitTip": "With children, choose one plaza sculpture as a meeting point before heading to the pier, where the pedestrian route changes."
       },
       "zh": {
         "title": "弗朗西斯科·哈维尔·西斯内罗斯广场",
@@ -496,12 +558,13 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "大西洋省政府实施广场改造。哥伦比亚港市政府发布公共空间使用及活动封闭公告。",
         "transport": "从萨尔加尔城堡搭当地交通到 主广场，第 3 街与第 4 大道步行段。镇中心的海滨景点可经广场步行衔接。",
         "region": "哥伦比亚港",
         "stay": "住哥伦比亚港镇中心方便步行串起主广场、旧站和码头；如果第一站是城堡，住萨尔加尔更顺路。",
         "localAddress": "主广场，第 3 街与第 4 大道步行段",
-        "caption": "景点实景：弗朗西斯科·哈维尔·西斯内罗斯广场"
+        "caption": "景点实景：弗朗西斯科·哈维尔·西斯内罗斯广场",
+        "visitTip": "带孩子的话，先选广场上一尊雕塑作为会合标记，之后再走进人行路线不同的码头区域。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Plaza+Principal+Francisco+Javier+Cisneros%2C+Puerto+Colombia%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -535,12 +598,13 @@
         "a1": "El exterior se ve desde el espacio público.",
         "hours": "El acceso interior se ajusta a los oficios y avisos parroquiales.",
         "fees": "El exterior se ve desde el espacio público.",
-        "management": "La parroquia dirige los oficios y el acceso al templo.",
+        "management": "La parroquia de Nuestra Señora del Carmen dirige los oficios y regula el acceso al santuario. La visita desde la calle puede hacerse por separado.",
         "transport": "Desde el Castillo de Salgar, toma transporte local hasta Calle 3 con carrera 7. En el casco, los lugares del frente marítimo se enlazan a pie por la plaza.",
         "region": "Puerto Colombia",
         "stay": "Alójate en el casco de Puerto Colombia para caminar entre plaza, estación y muelle; Salgar conviene si tu primera parada es el castillo.",
         "localAddress": "Calle 3 con carrera 7",
-        "caption": "Fotografía del lugar: Santuario Mariano Nuestra Señora del Carmen"
+        "caption": "Fotografía del lugar: Santuario Mariano Nuestra Señora del Carmen",
+        "visitTip": "Enlaza el santuario con la plaza por la calle 3. Dedica unos minutos a leer la silueta de la torre y el rosetón desde la acera antes de acercarte a la puerta."
       },
       "en": {
         "title": "Our Lady of Mount Carmel Sanctuary",
@@ -563,12 +627,13 @@
         "a1": "View the exterior from public space.",
         "hours": "Indoor access follows services and parish notices.",
         "fees": "View the exterior from public space.",
-        "management": "The parish handles services and access to the church.",
+        "management": "Our Lady of Mount Carmel parish leads services and manages access to the sanctuary. The exterior can be visited independently from the street.",
         "transport": "From Salgar Castle, take local transport to Calle 3 con carrera 7. In the town centre, the waterfront stops link on foot via the square.",
         "region": "Puerto Colombia",
         "stay": "Stay in central Puerto Colombia for walks between the square, station and pier. Salgar is convenient for a castle-first itinerary.",
         "localAddress": "Calle 3 con carrera 7",
-        "caption": "Photograph of the site: Our Lady of Mount Carmel Sanctuary"
+        "caption": "Photograph of the site: Our Lady of Mount Carmel Sanctuary",
+        "visitTip": "Link the sanctuary to the square via Calle 3. Pause on the pavement to see the tower and rose window before approaching the door."
       },
       "zh": {
         "title": "卡门圣母圣所",
@@ -591,12 +656,13 @@
         "a1": "可从公共空间看外观。",
         "hours": "室内通行按礼拜与堂区公告安排。",
         "fees": "可从公共空间看外观。",
-        "management": "堂区负责礼拜及教堂出入安排。",
+        "management": "卡门圣母堂区负责礼拜并安排圣所入内。街道上的外观可单独参观。",
         "transport": "从萨尔加尔城堡搭当地交通到 第 3 街与第 7 大道交叉口。镇中心的海滨景点可经广场步行衔接。",
         "region": "哥伦比亚港",
         "stay": "住哥伦比亚港镇中心方便步行串起主广场、旧站和码头；如果第一站是城堡，住萨尔加尔更顺路。",
         "localAddress": "第 3 街与第 7 大道交叉口",
-        "caption": "景点实景：卡门圣母圣所"
+        "caption": "景点实景：卡门圣母圣所",
+        "visitTip": "沿第 3 街把圣所和主广场串起来。到门口前先在人行道上停一停，看高塔轮廓与正面的圆形花窗。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Santuario+Mariano+Nuestra+Se%C3%B1ora+del+Carmen%2C+Calle+3+Carrera+7%2C+Puerto+Colombia%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -635,7 +701,8 @@
         "region": "Puerto Colombia",
         "stay": "Alójate en el casco de Puerto Colombia para caminar entre plaza, estación y muelle; Salgar conviene si tu primera parada es el castillo.",
         "localAddress": "Calle 1 entre carreras 5 y 7",
-        "caption": "Fotografía del lugar: Centro Gastronómico Muelle 1888"
+        "caption": "Fotografía del lugar: Centro Gastronómico Muelle 1888",
+        "visitTip": "Si tu prioridad es ver el faro al atardecer, come antes de iniciar el tramo hacia Miramar. Desde la plataforma exterior, toma la plaza como referencia para volver al casco."
       },
       "en": {
         "title": "Muelle 1888 Dining Centre",
@@ -663,7 +730,8 @@
         "region": "Puerto Colombia",
         "stay": "Stay in central Puerto Colombia for walks between the square, station and pier. Salgar is convenient for a castle-first itinerary.",
         "localAddress": "Calle 1 entre carreras 5 y 7",
-        "caption": "Photograph of the site: Muelle 1888 Dining Centre"
+        "caption": "Photograph of the site: Muelle 1888 Dining Centre",
+        "visitTip": "If you want sunset at the lighthouse, eat before setting off towards Miramar. From the outside terrace, use the square to orient your return to town."
       },
       "zh": {
         "title": "1888 码头美食中心",
@@ -691,7 +759,8 @@
         "region": "哥伦比亚港",
         "stay": "住哥伦比亚港镇中心方便步行串起主广场、旧站和码头；如果第一站是城堡，住萨尔加尔更顺路。",
         "localAddress": "第 1 街，第 5 与第 7 大道之间",
-        "caption": "景点实景：1888 码头美食中心"
+        "caption": "景点实景：1888 码头美食中心",
+        "visitTip": "想在灯塔看日落，就先吃饭，再走向米拉马尔。离开餐厅外侧平台时，以主广场为地标回镇区。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Muelle+1888+Centro+Gastron%C3%B3mico+Internacional%2C+Puerto+Colombia%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -730,7 +799,8 @@
         "region": "Tubará",
         "stay": "Para plazas y cultura, busca alojamiento cerca del casco de Tubará. Para pasar la mañana en la costa, elige alojamiento cercano al acceso de playa que vayas a usar.",
         "localAddress": "Acceso Playa Mendoza, Vía al Mar",
-        "caption": "Fotografía del lugar: Playa Mendoza"
+        "caption": "Fotografía del lugar: Playa Mendoza",
+        "visitTip": "Deja margen entre la playa y la siguiente parada. El acceso por carretera y el punto de recogida importan más para el horario que los metros que camines por la arena."
       },
       "en": {
         "title": "Mendoza Beach",
@@ -758,7 +828,8 @@
         "region": "Tubará",
         "stay": "Stay near central Tubará for its squares and cultural sites. For a morning on the coast, stay near the beach access you intend to use.",
         "localAddress": "Acceso Playa Mendoza, Vía al Mar",
-        "caption": "Photograph of the site: Mendoza Beach"
+        "caption": "Photograph of the site: Mendoza Beach",
+        "visitTip": "Leave a buffer before your next stop. The road access and pickup point matter more for timing than the length of your beach walk."
       },
       "zh": {
         "title": "门多萨海滩",
@@ -786,7 +857,8 @@
         "region": "图瓦拉",
         "stay": "以广场和文化场馆为主可住图瓦拉镇中心附近；要在海边过上午，就选靠近计划使用的海滩入口的住处。",
         "localAddress": "滨海公路的门多萨海滩入口",
-        "caption": "景点实景：门多萨海滩"
+        "caption": "景点实景：门多萨海滩",
+        "visitTip": "海滩和下一站之间多留一点时间。实际行程长短主要取决于公路入口与接车安排，沙滩步行距离反倒容易掌握。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Playa+Mendoza%2C+Tubar%C3%A1%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -825,7 +897,8 @@
         "region": "Juan de Acosta",
         "stay": "Busca una base que te facilite el regreso por carretera. Si haces la visita desde Salgar, acuerda la recogida antes de salir.",
         "localAddress": "Km 37, Vía al Mar, cruce hacia Santa Verónica",
-        "caption": "Fotografía del lugar: Parador Sombrero Vueltiao"
+        "caption": "Fotografía del lugar: Parador Sombrero Vueltiao",
+        "visitTip": "Haz la foto antes de reincorporarte a la vía. Desde el acceso del parador se distingue el borde de la cubierta sin tener que cruzar la troncal."
       },
       "en": {
         "title": "Sombrero Vueltiao Roadside Pavilion",
@@ -853,7 +926,8 @@
         "region": "Juan de Acosta",
         "stay": "Choose a base with a practical return route by road. On a day trip from Salgar, agree on your pickup before leaving.",
         "localAddress": "Km 37, Vía al Mar, cruce hacia Santa Verónica",
-        "caption": "Photograph of the site: Sombrero Vueltiao Roadside Pavilion"
+        "caption": "Photograph of the site: Sombrero Vueltiao Roadside Pavilion",
+        "visitTip": "Take the photo before rejoining the highway. You can see the roof edge from the pavilion entrance without crossing the main road."
       },
       "zh": {
         "title": "翻檐草帽旅游驿站",
@@ -881,7 +955,8 @@
         "region": "胡安德阿科斯塔",
         "stay": "选方便走公路返程的住宿。若从萨尔加尔当天往返，出发前约好接车。",
         "localAddress": "滨海公路 37 公里处，圣贝罗尼卡岔口",
-        "caption": "景点实景：翻檐草帽旅游驿站"
+        "caption": "景点实景：翻檐草帽旅游驿站",
+        "visitTip": "重新上公路前就把照片拍好。从驿站入口能看清屋檐边缘，无需横穿主干道。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Parador+Sombrero+Vueltiao%2C+Juan+de+Acosta%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -915,12 +990,13 @@
         "a1": "El exterior se ve desde el espacio público.",
         "hours": "El acceso interior se ajusta a los oficios y avisos parroquiales.",
         "fees": "El exterior se ve desde el espacio público.",
-        "management": "La parroquia dirige los oficios y el acceso al templo.",
+        "management": "La parroquia de Santo Domingo de Guzmán dirige el culto y orienta las visitas al templo. Para los pasos del atrio, sigue los avisos en el acceso.",
         "transport": "Desde Salgar, organiza el traslado por carretera hasta Atrio de Santo Domingo de Guzmán, casco urbano, en Usiacurí. Acuerda antes la recogida de regreso.",
         "region": "Usiacurí",
         "stay": "Dormir en el casco de Usiacurí facilita combinar cultura, miradores y una salida temprana al bosque; confirma por separado cada traslado rural.",
         "localAddress": "Atrio de Santo Domingo de Guzmán, casco urbano",
-        "caption": "Fotografía del lugar: Iglesia Santo Domingo de Guzmán"
+        "caption": "Fotografía del lugar: Iglesia Santo Domingo de Guzmán",
+        "visitTip": "Observa el campanario desde abajo antes de subir al atrio. Así verás cómo el templo marca la pendiente incluso si decides quedarte en el exterior."
       },
       "en": {
         "title": "Santo Domingo de Guzmán Church",
@@ -943,12 +1019,13 @@
         "a1": "View the exterior from public space.",
         "hours": "Indoor access follows services and parish notices.",
         "fees": "View the exterior from public space.",
-        "management": "The parish handles services and access to the church.",
+        "management": "Santo Domingo de Guzmán parish leads worship and advises visitors on church access. Follow entrance notices for the forecourt paths.",
         "transport": "From Salgar, arrange road transport to Atrio de Santo Domingo de Guzmán, casco urbano in Usiacurí. Agree on the return pickup in advance.",
         "region": "Usiacurí",
         "stay": "Staying in central Usiacurí makes it easier to combine cultural sites and viewpoints with an early forest visit. Arrange each rural transfer separately.",
         "localAddress": "Atrio de Santo Domingo de Guzmán, casco urbano",
-        "caption": "Photograph of the site: Santo Domingo de Guzmán Church"
+        "caption": "Photograph of the site: Santo Domingo de Guzmán Church",
+        "visitTip": "Look at the tower from below before climbing to the forecourt. You can see how the church marks the slope even on an exterior-only visit."
       },
       "zh": {
         "title": "圣多明戈·德·古斯曼教堂",
@@ -971,12 +1048,13 @@
         "a1": "可从公共空间看外观。",
         "hours": "室内通行按礼拜与堂区公告安排。",
         "fees": "可从公共空间看外观。",
-        "management": "堂区负责礼拜及教堂出入安排。",
+        "management": "圣多明戈·德·古斯曼堂区负责礼拜及教堂参观。前庭通行请按入口公告。",
         "transport": "从萨尔加尔走公路前往 乌西亚库里 的 镇区圣多明戈·德·古斯曼教堂前庭，提前约好返程接车。",
         "region": "乌西亚库里",
         "stay": "住乌西亚库里镇中心便于串起文化场所和观景点，也方便清早进林；去乡间的每段交通分别约好。",
         "localAddress": "镇区圣多明戈·德·古斯曼教堂前庭",
-        "caption": "景点实景：圣多明戈·德·古斯曼教堂"
+        "caption": "景点实景：圣多明戈·德·古斯曼教堂",
+        "visitTip": "先从坡下看钟楼，再走向前庭。即使只看外观，也能体会教堂在坡地小镇上的位置。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Iglesia+Santo+Domingo+de+Guzm%C3%A1n%2C+Usiacur%C3%AD%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1015,7 +1093,8 @@
         "region": "Usiacurí",
         "stay": "Dormir en el casco de Usiacurí facilita combinar cultura, miradores y una salida temprana al bosque; confirma por separado cada traslado rural.",
         "localAddress": "Centro de Desarrollo Artesanal Corina Urueta, casco urbano",
-        "caption": "Fotografía del lugar: Centro Artesanal Corina Urueta"
+        "caption": "Fotografía del lugar: Centro Artesanal Corina Urueta",
+        "visitTip": "Compara el reverso y el remate de dos tejidos antes de elegir. Si compras una cesta rígida, deja la visita para el final o pregunta dónde guardarla mientras recorres el pueblo."
       },
       "en": {
         "title": "Corina Urueta Craft Centre",
@@ -1043,7 +1122,8 @@
         "region": "Usiacurí",
         "stay": "Staying in central Usiacurí makes it easier to combine cultural sites and viewpoints with an early forest visit. Arrange each rural transfer separately.",
         "localAddress": "Centro de Desarrollo Artesanal Corina Urueta, casco urbano",
-        "caption": "Photograph of the site: Corina Urueta Craft Centre"
+        "caption": "Photograph of the site: Corina Urueta Craft Centre",
+        "visitTip": "Compare the reverse and edges of two woven pieces before choosing. If buying a rigid basket, leave this stop until last or ask about storing it as you walk around town."
       },
       "zh": {
         "title": "科里娜·乌鲁埃塔手工艺中心",
@@ -1071,7 +1151,8 @@
         "region": "乌西亚库里",
         "stay": "住乌西亚库里镇中心便于串起文化场所和观景点，也方便清早进林；去乡间的每段交通分别约好。",
         "localAddress": "乌西亚库里镇区的科里娜·乌鲁埃塔手工艺中心",
-        "caption": "景点实景：科里娜·乌鲁埃塔手工艺中心"
+        "caption": "景点实景：科里娜·乌鲁埃塔手工艺中心",
+        "visitTip": "挑选前对比两件编织品的反面和收边。要买不宜压扁的篮筐，可把这里放在最后一站，或先问能否短暂寄存。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Centro+Artesanal+Corina+Urueta%2C+Usiacur%C3%AD%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1105,12 +1186,13 @@
         "a1": "Consulta el costo de guía y traslado al organizar el recorrido.",
         "hours": "Acuerda por adelantado la hora de encuentro y la ruta permitida.",
         "fees": "Consulta el costo de guía y traslado al organizar el recorrido.",
-        "management": "La reserva es un distrito de manejo integrado; coordina la visita con los guías del municipio.",
+        "management": "La Corporación Autónoma Regional del Atlántico (CRA) documenta el plan de administración del distrito protegido en coordinación con la Alcaldía de Usiacurí. Para organizar el recorrido, contacta a un guía local.",
         "transport": "Desde Salgar, organiza el traslado por carretera hasta Vereda Luriza, zona rural de Usiacurí, en Usiacurí. Acuerda antes la recogida de regreso.",
         "region": "Usiacurí",
         "stay": "Dormir en el casco de Usiacurí facilita combinar cultura, miradores y una salida temprana al bosque; confirma por separado cada traslado rural.",
         "localAddress": "Vereda Luriza, zona rural de Usiacurí",
-        "caption": "Fotografía del lugar: Reserva de Luriza"
+        "caption": "Fotografía del lugar: Reserva de Luriza",
+        "visitTip": "Reserva la mañana para escuchar aves y evita encadenar el sendero con una cita ajustada en el casco. El punto de encuentro rural debe quedar acordado antes de salir."
       },
       "en": {
         "title": "Luriza Reserve",
@@ -1133,12 +1215,13 @@
         "a1": "Ask about guide and transfer costs when arranging the outing.",
         "hours": "Arrange a meeting time and an authorised route in advance.",
         "fees": "Ask about guide and transfer costs when arranging the outing.",
-        "management": "The reserve is an integrated management district. Coordinate visitor access with local guides.",
+        "management": "The Atlántico Regional Autonomous Corporation (CRA) documents a management plan for the protected district in coordination with the municipality of Usiacurí. Contact a local guide to organise your visit.",
         "transport": "From Salgar, arrange road transport to Vereda Luriza, zona rural de Usiacurí in Usiacurí. Agree on the return pickup in advance.",
         "region": "Usiacurí",
         "stay": "Staying in central Usiacurí makes it easier to combine cultural sites and viewpoints with an early forest visit. Arrange each rural transfer separately.",
         "localAddress": "Vereda Luriza, zona rural de Usiacurí",
-        "caption": "Photograph of the site: Luriza Reserve"
+        "caption": "Photograph of the site: Luriza Reserve",
+        "visitTip": "Set aside the morning for birds and avoid scheduling a tight appointment in town immediately after the trail. Agree on the rural meeting point before leaving."
       },
       "zh": {
         "title": "卢里萨自然保护区",
@@ -1161,15 +1244,17 @@
         "a1": "预约行程时询问向导及往返车费。",
         "hours": "事先约定集合时间和允许通行的路线。",
         "fees": "预约行程时询问向导及往返车费。",
-        "management": "保护区属于综合管理区，入内行程请与当地向导协调。",
+        "management": "大西洋省区域环境管理机构（CRA）公布了与乌西亚库里市政府协调制定的保护区管理计划。实地参观请与当地向导约定路线。",
         "transport": "从萨尔加尔走公路前往 乌西亚库里 的 乌西亚库里镇外卢里萨乡间区域，提前约好返程接车。",
         "region": "乌西亚库里",
         "stay": "住乌西亚库里镇中心便于串起文化场所和观景点，也方便清早进林；去乡间的每段交通分别约好。",
         "localAddress": "乌西亚库里镇外卢里萨乡间区域",
-        "caption": "景点实景：卢里萨自然保护区"
+        "caption": "景点实景：卢里萨自然保护区",
+        "visitTip": "把上午留给观鸟，步道之后别紧接着排镇内预约。出发前先和向导约定乡间集合点。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Reserva+de+Luriza%2C+Usiacur%C3%AD%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Reserva+de+Luriza%2C+Usiacur%C3%AD%2C+Atl%C3%A1ntico%2C+Colombia",
+    "managementSource": "https://www.crautonoma.gov.co/prensa/noticias/articulo-501-2"
   },
   {
     "slug": "plaza-san-luis-beltran-tubara",
@@ -1200,12 +1285,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Gobernación del Atlántico renovó el espacio público que rodea el templo. Para la plaza, consulta los avisos de la Alcaldía de Tubará; la parroquia San José regula el acceso al interior de la iglesia.",
         "transport": "Desde Salgar, organiza el traslado por carretera hasta Entorno de la parroquia San José, junto a Plaza de las Madres, en Tubará. Acuerda antes la recogida de regreso.",
         "region": "Tubará",
         "stay": "Para plazas y cultura, busca alojamiento cerca del casco de Tubará. Para pasar la mañana en la costa, elige alojamiento cercano al acceso de playa que vayas a usar.",
         "localAddress": "Entorno de la parroquia San José, junto a Plaza de las Madres",
-        "caption": "Fotografía del lugar: Plaza San Luis Beltrán"
+        "caption": "Fotografía del lugar: Plaza San Luis Beltrán",
+        "visitTip": "Toma las rampas desde el lado de la Plaza de las Madres si quieres reducir escalones. En la terraza baja, mira la fachada parroquial antes de subir al mirador."
       },
       "en": {
         "title": "San Luis Beltrán Square",
@@ -1228,12 +1314,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "The Atlántico department renovated the public space around the church. Check the municipality of Tubará for plaza notices. San José parish manages access to the church interior.",
         "transport": "From Salgar, arrange road transport to Entorno de la parroquia San José, junto a Plaza de las Madres in Tubará. Agree on the return pickup in advance.",
         "region": "Tubará",
         "stay": "Stay near central Tubará for its squares and cultural sites. For a morning on the coast, stay near the beach access you intend to use.",
         "localAddress": "Entorno de la parroquia San José, junto a Plaza de las Madres",
-        "caption": "Photograph of the site: San Luis Beltrán Square"
+        "caption": "Photograph of the site: San Luis Beltrán Square",
+        "visitTip": "Use the ramps from Plaza de las Madres to reduce stairs. Look at the parish facade from the lower terrace before going up to the lookout."
       },
       "zh": {
         "title": "圣路易斯·贝尔特兰广场",
@@ -1256,12 +1343,13 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "大西洋省政府整修了教堂周围的公共广场。广场通行看图瓦拉市政府公告，教堂室内由圣何塞堂区安排。",
         "transport": "从萨尔加尔走公路前往 图瓦拉 的 母亲广场旁的圣何塞堂区周边，提前约好返程接车。",
         "region": "图瓦拉",
         "stay": "以广场和文化场馆为主可住图瓦拉镇中心附近；要在海边过上午，就选靠近计划使用的海滩入口的住处。",
         "localAddress": "母亲广场旁的圣何塞堂区周边",
-        "caption": "景点实景：圣路易斯·贝尔特兰广场"
+        "caption": "景点实景：圣路易斯·贝尔特兰广场",
+        "visitTip": "想少走台阶，可从母亲广场一侧走坡道。在下层平台先看堂区立面，再走到广场观景处。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Plaza+San+Luis+Beltr%C3%A1n%2C+Tubar%C3%A1%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1300,7 +1388,8 @@
         "region": "Tubará",
         "stay": "Para plazas y cultura, busca alojamiento cerca del casco de Tubará. Para pasar la mañana en la costa, elige alojamiento cercano al acceso de playa que vayas a usar.",
         "localAddress": "Junto a Plaza de las Madres, casco urbano",
-        "caption": "Fotografía del lugar: Casa de Cultura Mokaná"
+        "caption": "Fotografía del lugar: Casa de Cultura Mokaná",
+        "visitTip": "Empieza en el lado abierto de la plaza para entender el conjunto. Después acércate a la celosía y observa cómo los huecos alteran la sombra de la fachada."
       },
       "en": {
         "title": "Mokaná Cultural Centre",
@@ -1328,7 +1417,8 @@
         "region": "Tubará",
         "stay": "Stay near central Tubará for its squares and cultural sites. For a morning on the coast, stay near the beach access you intend to use.",
         "localAddress": "Junto a Plaza de las Madres, casco urbano",
-        "caption": "Photograph of the site: Mokaná Cultural Centre"
+        "caption": "Photograph of the site: Mokaná Cultural Centre",
+        "visitTip": "Start on the open side of the plaza to see the whole building. Then go closer to the screen and notice how its openings change the shadow on the facade."
       },
       "zh": {
         "title": "莫卡纳文化之家",
@@ -1356,7 +1446,8 @@
         "region": "图瓦拉",
         "stay": "以广场和文化场馆为主可住图瓦拉镇中心附近；要在海边过上午，就选靠近计划使用的海滩入口的住处。",
         "localAddress": "镇中心母亲广场旁",
-        "caption": "景点实景：莫卡纳文化之家"
+        "caption": "景点实景：莫卡纳文化之家",
+        "visitTip": "先站在广场开阔一侧看建筑全貌，再靠近镂空外墙，观察光线如何穿过孔洞形成阴影。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Casa+de+Cultura+Mokan%C3%A1%2C+Tubar%C3%A1%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1395,7 +1486,8 @@
         "region": "Piojó",
         "stay": "Busca una base que te facilite el regreso por carretera. Si haces la visita desde Salgar, acuerda la recogida antes de salir.",
         "localAddress": "Reserva Natural Los Charcones, zona rural de Piojó",
-        "caption": "Fotografía del lugar: Reserva Los Charcones"
+        "caption": "Fotografía del lugar: Reserva Los Charcones",
+        "visitTip": "Deja que el guía marque el punto de retorno antes de llegar al cauce. Tras lluvia, conserva la pausa de observación en el bosque y ajusta el tramo rocoso a las condiciones del día."
       },
       "en": {
         "title": "Los Charcones Reserve",
@@ -1423,7 +1515,8 @@
         "region": "Piojó",
         "stay": "Choose a base with a practical return route by road. On a day trip from Salgar, agree on your pickup before leaving.",
         "localAddress": "Reserva Natural Los Charcones, zona rural de Piojó",
-        "caption": "Photograph of the site: Los Charcones Reserve"
+        "caption": "Photograph of the site: Los Charcones Reserve",
+        "visitTip": "Ask your guide to set a turnaround before reaching the streambed. After rain, keep the woodland observation stop and adapt the rocky section to conditions."
       },
       "zh": {
         "title": "洛斯查尔科内斯自然保护区",
@@ -1451,7 +1544,8 @@
         "region": "皮奥霍",
         "stay": "选方便走公路返程的住宿。若从萨尔加尔当天往返，出发前约好接车。",
         "localAddress": "皮奥霍乡间的洛斯查尔科内斯保护区",
-        "caption": "景点实景：洛斯查尔科内斯自然保护区"
+        "caption": "景点实景：洛斯查尔科内斯自然保护区",
+        "visitTip": "到河床前先请向导确定折返点。雨后可保留林间观察这一段，岩石河床则按当天情况调整。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Reserva+Los+Charcones%2C+Pioj%C3%B3%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1490,7 +1584,8 @@
         "region": "Soledad",
         "stay": "Busca una base que te facilite el regreso por carretera. Si haces la visita desde Salgar, acuerda la recogida antes de salir.",
         "localAddress": "Calle 13, Plaza Municipal, entre Carrera 20 y Carrera 19B",
-        "caption": "Fotografía del lugar: Casa Museo Bolivariano de Soledad"
+        "caption": "Fotografía del lugar: Casa Museo Bolivariano de Soledad",
+        "visitTip": "Al salir del patio, detente en la plaza para comparar la escala de la casa con la iglesia central. Deja el museo antes de la parada siguiente si reservas una visita guiada."
       },
       "en": {
         "title": "Soledad Bolívar House Museum",
@@ -1518,7 +1613,8 @@
         "region": "Soledad",
         "stay": "Choose a base with a practical return route by road. On a day trip from Salgar, agree on your pickup before leaving.",
         "localAddress": "Calle 13, Plaza Municipal, entre Carrera 20 y Carrera 19B",
-        "caption": "Photograph of the site: Soledad Bolívar House Museum"
+        "caption": "Photograph of the site: Soledad Bolívar House Museum",
+        "visitTip": "After the courtyard, pause in the square to compare the scale of the house with the central church. Put the museum first if you have booked a guided visit."
       },
       "zh": {
         "title": "索莱达玻利瓦尔故居博物馆",
@@ -1546,7 +1642,8 @@
         "region": "索莱达",
         "stay": "选方便走公路返程的住宿。若从萨尔加尔当天往返，出发前约好接车。",
         "localAddress": "市政广场第 13 街，第 20 与第 19B 大道之间",
-        "caption": "景点实景：索莱达玻利瓦尔故居博物馆"
+        "caption": "景点实景：索莱达玻利瓦尔故居博物馆",
+        "visitTip": "看完庭院后到广场停一下，把故居尺度与中心教堂作对照。若预约了导览，按导览时段优先安排这站。"
       }
     },
     "map": "https://www.google.com/maps/search/?api=1&query=Casa+Museo+Sim%C3%B3n+Bol%C3%ADvar+Calle+13+Plaza+Municipal%2C+Soledad%2C+Atl%C3%A1ntico%2C+Colombia"
@@ -1580,12 +1677,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Carrera 64B #85-138. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 64B #85-138",
-        "caption": "Fotografía del lugar: Parque La Electrificadora"
+        "caption": "Fotografía del lugar: Parque La Electrificadora",
+        "visitTip": "Para una visita corta, haz una sola vuelta y regresa por el obelisco. Es una referencia más fácil de compartir que el nombre de los senderos."
       },
       "en": {
         "title": "La Electrificadora Park",
@@ -1608,12 +1706,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Carrera 64B #85-138. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 64B #85-138",
-        "caption": "Photograph of the site: La Electrificadora Park"
+        "caption": "Photograph of the site: La Electrificadora Park",
+        "visitTip": "For a short visit, make one loop and return via the obelisk. It is easier to share as a meeting point than individual paths."
       },
       "zh": {
         "title": "电力公园",
@@ -1636,15 +1735,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 第 64B 大道 85-138 号 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 64B 大道 85-138 号",
-        "caption": "景点实景：电力公园"
+        "caption": "景点实景：电力公园",
+        "visitTip": "时间短就绕一圈，从方尖碑处折返。和同行者约在碑旁，比用园内小径当会合点更好找。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+La+Electrificadora%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+La+Electrificadora%2C+Carrera+64B+%2385-138%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-realismo-magico",
@@ -1675,12 +1775,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Carrera 65 con calle 99. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 65 con calle 99",
-        "caption": "Fotografía del lugar: Parque Realismo Mágico"
+        "caption": "Fotografía del lugar: Parque Realismo Mágico",
+        "visitTip": "Mira los lienzos antes de detenerte en los juegos. Si solo tienes media hora, quédate en el parque principal y deja Las Aromáticas para otra tarde."
       },
       "en": {
         "title": "Magical Realism Park",
@@ -1703,12 +1804,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Carrera 65 con calle 99. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 65 con calle 99",
-        "caption": "Photograph of the site: Magical Realism Park"
+        "caption": "Photograph of the site: Magical Realism Park",
+        "visitTip": "See the canvases before stopping at the playground. If you only have half an hour, stay in the main park and save Las Aromáticas for another afternoon."
       },
       "zh": {
         "title": "魔幻现实主义公园",
@@ -1731,15 +1833,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 第 65 大道与第 99 街交叉口 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 65 大道与第 99 街交叉口",
-        "caption": "景点实景：魔幻现实主义公园"
+        "caption": "景点实景：魔幻现实主义公园",
+        "visitTip": "先沿步道看画，再在游乐区停留。只有半小时的话，先逛主园区，拉斯阿罗马蒂卡斯可留到下次。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Realismo+M%C3%A1gico%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Realismo+M%C3%A1gico%2C+Carrera+65+con+calle+99%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "museo-romantico",
@@ -1775,7 +1878,8 @@
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 54 #59-199, El Prado",
-        "caption": "Fotografía del lugar: Museo Romántico"
+        "caption": "Fotografía del lugar: Museo Romántico",
+        "visitTip": "Llega a la hora de apertura si quieres reservar tiempo para leer documentos. Al salir, sigue a pie hacia el Parque Santander para poner la casa en contexto."
       },
       "en": {
         "title": "Romantic Museum",
@@ -1803,7 +1907,8 @@
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 54 #59-199, El Prado",
-        "caption": "Photograph of the site: Romantic Museum"
+        "caption": "Photograph of the site: Romantic Museum",
+        "visitTip": "Arrive near opening time if you want time for the documents. Afterwards, walk towards Santander Park to see the house in its neighbourhood context."
       },
       "zh": {
         "title": "巴兰基亚浪漫博物馆",
@@ -1831,10 +1936,11 @@
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "埃尔普拉多，第 54 大道 59-199 号",
-        "caption": "景点实景：巴兰基亚浪漫博物馆"
+        "caption": "景点实景：巴兰基亚浪漫博物馆",
+        "visitTip": "想仔细读文献，可以接近开门时间抵达。出来后步行去桑坦德公园，顺路观察旧宅所在的街区。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Museo+Rom%C3%A1ntico%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Museo+Rom%C3%A1ntico%2C+Carrera+54+%2359-199%2C+El+Prado%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-santander",
@@ -1865,12 +1971,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia El Prado, sector Calle 64 y Carrera 54. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "El Prado, sector Calle 64 y Carrera 54",
-        "caption": "Fotografía del lugar: Parque Santander"
+        "caption": "Fotografía del lugar: Parque Santander",
+        "visitTip": "Dedica la parada al monumento y al arbolado. Si después vas al Museo Romántico, comprueba primero que coincida con sus tardes de apertura."
       },
       "en": {
         "title": "Santander Park",
@@ -1893,12 +2000,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver El Prado, sector Calle 64 y Carrera 54. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "El Prado, sector Calle 64 y Carrera 54",
-        "caption": "Photograph of the site: Santander Park"
+        "caption": "Photograph of the site: Santander Park",
+        "visitTip": "Use this stop for the monument and tree cover. If you plan to continue to the Romantic Museum, check that its afternoon opening fits your walk."
       },
       "zh": {
         "title": "桑坦德公园",
@@ -1921,15 +2029,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 埃尔普拉多，第 64 街与第 54 大道一带 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "埃尔普拉多，第 64 街与第 54 大道一带",
-        "caption": "景点实景：桑坦德公园"
+        "caption": "景点实景：桑坦德公园",
+        "visitTip": "这一站先看纪念像与林木。接着去浪漫博物馆的话，请先确认当天是博物馆开放的下午。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Santander+El+Prado+Calle+64%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Santander+El+Prado+Calle+64%2C+El+Prado%2C+sector+Calle+64+y+Carrera+54%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-sagrado-corazon",
@@ -1960,12 +2069,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Carrera 42E #80-140. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 42E #80-140",
-        "caption": "Fotografía del lugar: Parque Sagrado Corazón"
+        "caption": "Fotografía del lugar: Parque Sagrado Corazón",
+        "visitTip": "En un día sin función, sitúate en la zona del público y mira la concha de frente. En día de concierto, prevé una salida distinta para evitar confundir el punto de recogida."
       },
       "en": {
         "title": "Sacred Heart Park",
@@ -1988,12 +2098,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Carrera 42E #80-140. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 42E #80-140",
-        "caption": "Photograph of the site: Sacred Heart Park"
+        "caption": "Photograph of the site: Sacred Heart Park",
+        "visitTip": "Between events, stand in the audience area and look at the bandshell head-on. On a concert day, agree on an exit and pickup point beforehand."
       },
       "zh": {
         "title": "圣心公园",
@@ -2016,15 +2127,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 第 42E 大道 80-140 号 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 42E 大道 80-140 号",
-        "caption": "景点实景：圣心公园"
+        "caption": "景点实景：圣心公园",
+        "visitTip": "没有演出时，可以站到观众区正面看舞台。音乐会当天先约好散场出口和上车点。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Sagrado+Coraz%C3%B3n%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Sagrado+Coraz%C3%B3n%2C+Carrera+42E+%2380-140%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "fabrica-de-cultura",
@@ -2060,7 +2172,8 @@
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 50 con calle 40, Barrio Abajo",
-        "caption": "Fotografía del lugar: Fábrica de Cultura"
+        "caption": "Fotografía del lugar: Fábrica de Cultura",
+        "visitTip": "Si vas por la arquitectura, rodea primero el espacio accesible desde la calle y observa las conexiones verticales. Para una sesión pública, llega antes de la hora indicada."
       },
       "en": {
         "title": "Fábrica de Cultura",
@@ -2088,7 +2201,8 @@
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 50 con calle 40, Barrio Abajo",
-        "caption": "Photograph of the site: Fábrica de Cultura"
+        "caption": "Photograph of the site: Fábrica de Cultura",
+        "visitTip": "If you are there for architecture, start with the street-facing public space and notice the vertical connections. For a public session, arrive before the posted time."
       },
       "zh": {
         "title": "文化工厂",
@@ -2116,10 +2230,11 @@
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "巴里奥阿瓦霍，第 50 大道与第 40 街交叉口",
-        "caption": "景点实景：文化工厂"
+        "caption": "景点实景：文化工厂",
+        "visitTip": "如果主要看建筑，先绕街面公共空间走一圈，观察楼梯和通道怎样串起不同楼层。参加公开场次则按公布时间提前抵达。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=F%C3%A1brica+de+Cultura%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=F%C3%A1brica+de+Cultura%2C+Carrera+50+con+calle+40%2C+Barrio+Abajo%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "galeria-artesanal-calle-72",
@@ -2155,7 +2270,8 @@
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Calle 72 #46-01",
-        "caption": "Fotografía del lugar: Galería Artesanal y Comercial de la Calle 72"
+        "caption": "Fotografía del lugar: Galería Artesanal y Comercial de la Calle 72",
+        "visitTip": "Deja los pasillos del estadio para después de comprar si no hay partido. En jornada de evento, prioriza la galería antes de que aumente el flujo peatonal de la calle 72."
       },
       "en": {
         "title": "Calle 72 Artisan and Shopping Gallery",
@@ -2183,7 +2299,8 @@
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Calle 72 #46-01",
-        "caption": "Photograph of the site: Calle 72 Artisan and Shopping Gallery"
+        "caption": "Photograph of the site: Calle 72 Artisan and Shopping Gallery",
+        "visitTip": "On a non-match day, walk towards the stadium after browsing. On an event day, visit the gallery before foot traffic builds on Calle 72."
       },
       "zh": {
         "title": "第 72 街手工艺商业廊",
@@ -2211,10 +2328,11 @@
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 72 街 46-01 号",
-        "caption": "景点实景：第 72 街手工艺商业廊"
+        "caption": "景点实景：第 72 街手工艺商业廊",
+        "visitTip": "没有比赛时可逛完商廊再看体育场。比赛日则尽量在人流集中前先逛商廊。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Galer%C3%ADa+Artesanal+y+Comercial+de+la+Calle+72%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Galer%C3%ADa+Artesanal+y+Comercial+de+la+Calle+72%2C+Calle+72+%2346-01%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-suri-salcedo",
@@ -2245,12 +2363,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Calle 70 #46-15, barrio Colombia. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Calle 70 #46-15, barrio Colombia",
-        "caption": "Fotografía del lugar: Parque Tomás Surí Salcedo"
+        "caption": "Fotografía del lugar: Parque Tomás Surí Salcedo",
+        "visitTip": "Entra por la calle 70 y conserva la misma salida si tienes una recogida. Para continuar a pie, orienta la segunda parte de la vuelta hacia la carrera 46."
       },
       "en": {
         "title": "Tomás Surí Salcedo Park",
@@ -2273,12 +2392,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Calle 70 #46-15, barrio Colombia. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Calle 70 #46-15, barrio Colombia",
-        "caption": "Photograph of the site: Tomás Surí Salcedo Park"
+        "caption": "Photograph of the site: Tomás Surí Salcedo Park",
+        "visitTip": "Use Calle 70 for both entry and exit if someone is picking you up. To continue on foot, orient the second part of the loop towards Carrera 46."
       },
       "zh": {
         "title": "托马斯·苏里·萨尔塞多公园",
@@ -2301,15 +2421,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 哥伦比亚街区，第 70 街 46-15 号 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "哥伦比亚街区，第 70 街 46-15 号",
-        "caption": "景点实景：托马斯·苏里·萨尔塞多公园"
+        "caption": "景点实景：托马斯·苏里·萨尔塞多公园",
+        "visitTip": "约车接送时可从第 70 街同一入口出入。接下来打算步行的话，后半段朝第 46 大道方向走。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Tom%C3%A1s+Sur%C3%AD+Salcedo%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Tom%C3%A1s+Sur%C3%AD+Salcedo%2C+Calle+70+%2346-15%2C+barrio+Colombia%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "estadio-romelio-martinez",
@@ -2345,7 +2466,8 @@
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 46 #72-155",
-        "caption": "Fotografía del lugar: Estadio Romelio Martínez"
+        "caption": "Fotografía del lugar: Estadio Romelio Martínez",
+        "visitTip": "Para ver la tribuna histórica desde fuera, elige una jornada sin montaje de evento. Si vas al partido, deja las fotos para el tramo que no bloquee el acceso de tu puerta."
       },
       "en": {
         "title": "Romelio Martínez Stadium",
@@ -2373,7 +2495,8 @@
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 46 #72-155",
-        "caption": "Photograph of the site: Romelio Martínez Stadium"
+        "caption": "Photograph of the site: Romelio Martínez Stadium",
+        "visitTip": "For an exterior view of the historic stand, choose a day without event setup. If attending a match, take photos away from the queue for your gate."
       },
       "zh": {
         "title": "罗梅利奥·马丁内斯体育场",
@@ -2401,10 +2524,11 @@
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 46 大道 72-155 号",
-        "caption": "景点实景：罗梅利奥·马丁内斯体育场"
+        "caption": "景点实景：罗梅利奥·马丁内斯体育场",
+        "visitTip": "想从室外仔细看历史看台，选没有布置活动的日子。比赛日拍照时避开指定入场门的排队区域。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Estadio+Romelio+Mart%C3%ADnez%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Estadio+Romelio+Mart%C3%ADnez%2C+Carrera+46+%2372-155%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-almendra",
@@ -2435,12 +2559,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Calle 38 #30-14. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Calle 38 #30-14",
-        "caption": "Fotografía del lugar: Parque Almendra"
+        "caption": "Fotografía del lugar: Parque Almendra",
+        "visitTip": "Mira la concha desde ambos lados del área de público para apreciar el perfil de la cubierta. Si hay actividad de lectura, deja libres los espacios reservados al grupo."
       },
       "en": {
         "title": "Almendra Park",
@@ -2463,12 +2588,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Calle 38 #30-14. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Calle 38 #30-14",
-        "caption": "Photograph of the site: Almendra Park"
+        "caption": "Photograph of the site: Almendra Park",
+        "visitTip": "Look at the stage from both sides of the audience area to see the curve of the roof. During a reading activity, leave space for the group."
       },
       "zh": {
         "title": "阿尔门德拉公园",
@@ -2491,15 +2617,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 第 38 街 30-14 号 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "第 38 街 30-14 号",
-        "caption": "景点实景：阿尔门德拉公园"
+        "caption": "景点实景：阿尔门德拉公园",
+        "visitTip": "从观众区两侧看舞台，比较弧形顶棚的轮廓。有阅读活动时，把预留位置让给参加者。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Almendra%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Almendra%2C+Calle+38+%2330-14%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-pablo-neruda",
@@ -2530,12 +2657,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Calle 49 #5B Sur, Conidec. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Calle 49 #5B Sur, Conidec",
-        "caption": "Fotografía del lugar: Parque Pablo Neruda"
+        "caption": "Fotografía del lugar: Parque Pablo Neruda",
+        "visitTip": "Si visitas con niños, alterna la plazoleta con el área de juegos y deja la cancha para el final. La rampa es una buena referencia para reunirse sin pisar la zona deportiva."
       },
       "en": {
         "title": "Pablo Neruda Park",
@@ -2558,12 +2686,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Calle 49 #5B Sur, Conidec. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Calle 49 #5B Sur, Conidec",
-        "caption": "Photograph of the site: Pablo Neruda Park"
+        "caption": "Photograph of the site: Pablo Neruda Park",
+        "visitTip": "With children, alternate plaza time and the playground, leaving the pitch until last. Use the ramp as a meeting landmark away from the sports surface."
       },
       "zh": {
         "title": "巴勃罗·聂鲁达公园",
@@ -2586,15 +2715,16 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 科尼德克，南第 49 街 5B 附近 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "科尼德克，南第 49 街 5B 附近",
-        "caption": "景点实景：巴勃罗·聂鲁达公园"
+        "caption": "景点实景：巴勃罗·聂鲁达公园",
+        "visitTip": "带孩子时可先走小广场和游乐区，把球场留到最后。在坡道附近会合，避免踩进比赛区域。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Pablo+Neruda%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Pablo+Neruda%2C+Calle+49+%235B+Sur%2C+Conidec%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "estadio-edgar-renteria",
@@ -2630,7 +2760,8 @@
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Calle 47 #56-12, Montecristo",
-        "caption": "Fotografía del lugar: Estadio Édgar Rentería"
+        "caption": "Fotografía del lugar: Estadio Édgar Rentería",
+        "visitTip": "Si el museo es lo principal, consulta su horario antes de elegir partido. Para una visita exterior, busca el nombre del estadio en la fachada antes de rodear el recinto."
       },
       "en": {
         "title": "Édgar Rentería Stadium",
@@ -2658,7 +2789,8 @@
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Calle 47 #56-12, Montecristo",
-        "caption": "Photograph of the site: Édgar Rentería Stadium"
+        "caption": "Photograph of the site: Édgar Rentería Stadium",
+        "visitTip": "If the museum is your priority, check its hours before picking a game. For an exterior visit, find the stadium name on the facade before circling the block."
       },
       "zh": {
         "title": "埃德加·伦特里亚棒球场",
@@ -2686,10 +2818,11 @@
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "蒙特克里斯托，第 47 街 56-12 号",
-        "caption": "景点实景：埃德加·伦特里亚棒球场"
+        "caption": "景点实景：埃德加·伦特里亚棒球场",
+        "visitTip": "如果主要看博物馆，先确定开放时段再选比赛。只看外围的话，先找外墙上的球场名，再沿街绕行。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Estadio+%C3%89dgar+Renter%C3%ADa%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Estadio+%C3%89dgar+Renter%C3%ADa%2C+Calle+47+%2356-12%2C+Montecristo%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   },
   {
     "slug": "parque-calancala",
@@ -2720,12 +2853,13 @@
         "a1": "Acceso exterior libre.",
         "hours": "Paseo por espacio público; sigue los avisos del lugar.",
         "fees": "Acceso exterior libre.",
-        "management": "La alcaldía correspondiente informa sobre el acceso al espacio público y los cierres por eventos.",
+        "management": "La Alcaldía de Barranquilla informa sobre el uso del parque público y los cierres por eventos.",
         "transport": "Desde Salgar, viaja por carretera a Barranquilla y da al conductor la referencia Carrera 32 #51, barrio Chiquinquirá. Si vienes en transporte público, confirma el último tramo en la ciudad antes de salir.",
         "region": "Barranquilla",
         "stay": "Si combinas varias visitas urbanas, elige una base en Barranquilla y agrupa los lugares por barrio. Para dormir en Salgar, acuerda el último traslado antes de quedarte a un evento.",
         "localAddress": "Carrera 32 #51, barrio Chiquinquirá",
-        "caption": "Fotografía del lugar: Parque Calancala"
+        "caption": "Fotografía del lugar: Parque Calancala",
+        "visitTip": "Con niños de edades distintas, acuerda reunirte en el sendero junto a la estructura de cuerda; evita esperar justo debajo de los elementos de escalada."
       },
       "en": {
         "title": "Calancala Park",
@@ -2748,12 +2882,13 @@
         "a1": "Free outdoor access.",
         "hours": "Public outdoor visit. Follow signs on site.",
         "fees": "Free outdoor access.",
-        "management": "The local municipality handles public-space access notices and event closures.",
+        "management": "Barranquilla’s district government provides notices on public access and event closures in the park.",
         "transport": "From Salgar, travel by road to Barranquilla and give the driver Carrera 32 #51, barrio Chiquinquirá. If using public transport, check the final city leg before setting out.",
         "region": "Barranquilla",
         "stay": "For several city visits, stay in Barranquilla and group stops by neighbourhood. If sleeping in Salgar, settle the final transfer before staying for an event.",
         "localAddress": "Carrera 32 #51, barrio Chiquinquirá",
-        "caption": "Photograph of the site: Calancala Park"
+        "caption": "Photograph of the site: Calancala Park",
+        "visitTip": "With children of different ages, meet on the path beside the rope structure. Avoid waiting directly under the climbing equipment."
       },
       "zh": {
         "title": "卡兰卡拉公园",
@@ -2776,14 +2911,15 @@
         "a1": "户外区域免费。",
         "hours": "可在公共户外空间步行，留意现场标识。",
         "fees": "户外区域免费。",
-        "management": "当地市政府发布公共空间通行信息和活动封闭公告。",
+        "management": "巴兰基亚市政府发布公园公共区域通行和活动封闭公告。",
         "transport": "从萨尔加尔走公路到巴兰基亚，把 奇金基拉，第 32 大道与第 51 街交叉口 告诉司机。搭公共交通时，出发前先核对市区最后一段。",
         "region": "巴兰基亚",
         "stay": "当天要逛多处市区景点，可住巴兰基亚并按街区串游；若住萨尔加尔，留下来看活动前先落实末段返程。",
         "localAddress": "奇金基拉，第 32 大道与第 51 街交叉口",
-        "caption": "景点实景：卡兰卡拉公园"
+        "caption": "景点实景：卡兰卡拉公园",
+        "visitTip": "同行孩子年龄不同，可以约在绳网旁的步道碰面，避开攀爬设施正下方。"
       }
     },
-    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Calancala%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
+    "map": "https://www.google.com/maps/search/?api=1&query=Parque+Calancala%2C+Carrera+32+%2351%2C+barrio+Chiquinquir%C3%A1%2C+Barranquilla%2C+Atl%C3%A1ntico%2C+Colombia"
   }
 ]

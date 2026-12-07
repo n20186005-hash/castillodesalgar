@@ -1,4 +1,4 @@
-import { nearbyPlaces, nearbyLabels, type NearbyLanguage } from '@/data/nearby';
+import { nearbyPlaces, newNearbyPlaces, nearbyLabels, type NearbyLanguage } from '@/data/nearby';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -60,7 +60,23 @@ export default async function HomePage({
         <section id="nearby" className="mx-auto max-w-5xl px-4 py-14 sm:px-6">
           <h2 className="font-display text-3xl font-semibold">{nearby.directory}</h2>
           <p className="my-4">{nearby.intro}</p>
-          <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{nearbyPlaces.map(place => <li key={place.slug}><a className="block border rounded-lg p-3 hover:underline" href={'/'+locale+'/nearby/'+place.slug}>{place.copy[language].title}</a></li>)}</ul>
+          {[
+            { title: nearby.latest, places: newNearbyPlaces },
+            { title: nearby.more, places: nearbyPlaces.filter(place => !newNearbyPlaces.includes(place)) },
+          ].map(({ title, places }) => (
+            <div key={title} className="mt-6">
+              <h3 className="font-display text-xl font-semibold mb-3">{title}</h3>
+              <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+                {places.map(place => (
+                  <li key={place.slug}>
+                    <a className="block border rounded-lg p-3 hover:underline" href={'/'+locale+'/nearby/'+place.slug}>
+                      {place.copy[language].title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </section>
         <MapEmbed />
       </main>
